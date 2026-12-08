@@ -21,6 +21,8 @@ purchasing, sales, customers, and financial transactions.
   transfers between payment methods. Review balances by payment method.
 - **Dashboard and reports:** View pending sales, recent transactions, income
   and expenses, yearly activity, and inventory statistics.
+- **Display preferences:** Switch between light and dark themes; the selection
+  is remembered in the current browser.
 - **User and account management:** Sign in, manage users, and update account
   details and passwords.
 

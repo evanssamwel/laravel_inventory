@@ -39,7 +39,8 @@ class WorkflowPagesTest extends TestCase
 
         $this->actingAs($user)
             ->get(route('transactions.stats'))
-            ->assertOk();
+            ->assertOk()
+            ->assertSee('id="theme-toggle"', false);
 
         $method = PaymentMethod::create(['name' => 'Cash']);
 
