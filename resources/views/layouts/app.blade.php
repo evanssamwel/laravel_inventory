@@ -19,7 +19,7 @@
         <!-- CSS -->
         <link href="{{ asset('assets') }}/css/white-dashboard.css?v=1.0.0" rel="stylesheet" />
         <link href="{{ asset('assets') }}/css/theme.css" rel="stylesheet" />
-        <link href="{{ asset('assets') }}/css/app-overrides.css" rel="stylesheet" />
+        <link href="{{ asset('assets') }}/css/app-overrides.css?v=1.1.0" rel="stylesheet" />
     </head>
     <body class="white-content {{ $class ?? '' }}">
         @auth()

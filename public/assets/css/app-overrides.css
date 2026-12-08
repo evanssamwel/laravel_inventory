@@ -26,6 +26,22 @@ body.register-page {
     color: #1d253b;
 }
 
+.content .row > [class*="col-"] {
+    min-width: 0;
+}
+
+.table-responsive {
+    max-width: 100%;
+}
+
+@media (max-width: 575.98px) {
+    .card-header .row > .col-8,
+    .card-header .row > .col-4 {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+}
+
 .auth-nav {
     position: relative;
     z-index: 1;
