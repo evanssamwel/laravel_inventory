@@ -19,6 +19,7 @@
         <!-- CSS -->
         <link href="{{ asset('assets') }}/css/white-dashboard.css?v=1.0.0" rel="stylesheet" />
         <link href="{{ asset('assets') }}/css/theme.css" rel="stylesheet" />
+        <link href="{{ asset('assets') }}/css/app-overrides.css" rel="stylesheet" />
     </head>
     <body class="white-content {{ $class ?? '' }}">
         @auth()
@@ -37,16 +38,12 @@
                 @csrf
             </form>
         @else
-            @include('layouts.navbars.navbar')
-            <div class="wrapper wrapper-full-page">
-                <div class="full-page {{ $contentClass ?? '' }}">
-                    <div class="content">
-                        <div class="container">
-                            @yield('content')
-                        </div>
-                    </div>
+            @include('layouts.navbars.navs.guest')
+            <main class="auth-main">
+                <div class="auth-container">
+                    @yield('content')
                 </div>
-            </div>
+            </main>
         @endauth
 
         <script src="{{ asset('assets') }}/js/core/jquery.min.js"></script>
