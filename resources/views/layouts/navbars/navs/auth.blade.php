@@ -17,6 +17,11 @@
         </button>
         <div class="collapse navbar-collapse" id="navigation">
             <ul class="navbar-nav ml-auto">
+                <li class="nav-item">
+                    <button id="theme-toggle" class="nav-link theme-toggle" type="button" aria-label="{{ __('Switch to dark mode') }}" aria-pressed="false">
+                        <span class="theme-toggle-label">{{ __('Dark mode') }}</span>
+                    </button>
+                </li>
                 <!-- <li class="search-bar input-group">
                     <button class="btn btn-link" id="search-button" data-toggle="modal" data-target="#searchModal"><i class="tim-icons icon-zoom-split"></i>
                         <span class="d-lg-none d-md-block">{{ __('Search') }}</span>

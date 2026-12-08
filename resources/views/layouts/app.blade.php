@@ -23,6 +23,13 @@
     </head>
     <body class="white-content {{ $class ?? '' }}">
         @auth()
+        <script>
+            if (localStorage.getItem('inventory-theme') === 'dark') {
+                document.body.classList.remove('white-content');
+            }
+        </script>
+        @endauth
+        @auth()
             <div class="wrapper">
                     @include('layouts.navbars.sidebar')
                 <div class="main-panel">
@@ -59,6 +66,30 @@
         <script src="{{ asset('assets') }}/js/theme.js"></script>
         <script>
             $(document).ready(function() {
+                const themeToggle = $('#theme-toggle');
+                const darkModeLabel = @json(__('Dark mode'));
+                const lightModeLabel = @json(__('Light mode'));
+                const switchToDarkModeLabel = @json(__('Switch to dark mode'));
+                const switchToLightModeLabel = @json(__('Switch to light mode'));
+                const updateThemeToggle = function() {
+                    const darkModeEnabled = !document.body.classList.contains('white-content');
+                    const label = darkModeEnabled ? lightModeLabel : darkModeLabel;
+
+                    themeToggle
+                        .attr('aria-label', darkModeEnabled ? switchToLightModeLabel : switchToDarkModeLabel)
+                        .attr('aria-pressed', darkModeEnabled)
+                        .find('.theme-toggle-label')
+                        .text(label);
+                };
+
+                updateThemeToggle();
+                themeToggle.on('click', function() {
+                    const darkModeEnabled = document.body.classList.toggle('white-content') === false;
+
+                    localStorage.setItem('inventory-theme', darkModeEnabled ? 'dark' : 'light');
+                    updateThemeToggle();
+                });
+
                 $().ready(function() {
                     $sidebar = $('.sidebar');
                     $navbar = $('.navbar');

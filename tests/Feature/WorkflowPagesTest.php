@@ -3,6 +3,7 @@
 namespace Tests\Feature;
 
 use App\User;
+use App\PaymentMethod;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\Hash;
 use Tests\TestCase;
@@ -35,5 +36,15 @@ class WorkflowPagesTest extends TestCase
                 ->assertOk()
                 ->assertSee($emptyState);
         }
+
+        $this->actingAs($user)
+            ->get(route('transactions.stats'))
+            ->assertOk();
+
+        $method = PaymentMethod::create(['name' => 'Cash']);
+
+        $this->actingAs($user)
+            ->get(route('methods.show', $method))
+            ->assertOk();
     }
 }

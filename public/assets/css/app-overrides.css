@@ -7,6 +7,25 @@ body.register-page {
         linear-gradient(145deg, #f8fafc 0%, #edf3f6 100%);
 }
 
+.theme-toggle {
+    display: inline-flex;
+    align-items: center;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+    font: inherit;
+}
+
+.theme-toggle:focus-visible {
+    border-radius: 6px;
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+}
+
+.white-content .theme-toggle {
+    color: #1d253b;
+}
+
 .auth-nav {
     position: relative;
     z-index: 1;

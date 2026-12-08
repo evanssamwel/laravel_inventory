@@ -34,9 +34,10 @@ class TransactionController extends Controller
 
     public function stats()
     {
-        Carbon::setWeekStartsAt(Carbon::SUNDAY);
-        Carbon::setWeekEndsAt(Carbon::SATURDAY);
-        
+        $now = Carbon::now();
+        $weekStart = $now->copy()->startOfWeek(Carbon::SUNDAY);
+        $weekEnd = $now->copy()->endOfWeek(Carbon::SATURDAY);
+
         $salesperiods = [];
         $transactionsperiods = [];
 
@@ -46,8 +47,8 @@ class TransactionController extends Controller
         $salesperiods['Yesterday'] = Sale::whereBetween('created_at', [Carbon::now()->subDay(1)->startOfDay(), Carbon::now()->subDay(1)->endOfDay()])->get();
         $transactionsperiods['Yesterday'] = Transaction::whereBetween('created_at', [Carbon::now()->subDay(1)->startOfDay(), Carbon::now()->subDay(1)->endOfDay()])->get();
 
-        $salesperiods['Week'] = Sale::whereBetween('created_at', [Carbon::now()->startOfWeek(), Carbon::now()->endOfWeek()])->get();
-        $transactionsperiods['Week'] = Transaction::whereBetween('created_at', [Carbon::now()->startOfWeek(), Carbon::now()->endOfWeek()])->get();
+        $salesperiods['Week'] = Sale::whereBetween('created_at', [$weekStart, $weekEnd])->get();
+        $transactionsperiods['Week'] = Transaction::whereBetween('created_at', [$weekStart, $weekEnd])->get();
 
         $salesperiods['Month'] = Sale::whereBetween('created_at', [Carbon::now()->startOfMonth(), Carbon::now()->endOfMonth()])->get();
         $transactionsperiods['Month'] = Transaction::whereBetween('created_at', [Carbon::now()->startOfMonth(), Carbon::now()->endOfMonth()])->get();

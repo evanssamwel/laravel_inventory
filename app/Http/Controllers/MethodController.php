@@ -55,8 +55,9 @@ class MethodController extends Controller
      */
     public function show(PaymentMethod $method)
     {
-        Carbon::setWeekStartsAt(Carbon::SUNDAY);
-        Carbon::setWeekEndsAt(Carbon::SATURDAY);
+        $now = Carbon::now();
+        $weekStart = $now->copy()->startOfWeek(Carbon::SUNDAY);
+        $weekEnd = $now->copy()->endOfWeek(Carbon::SATURDAY);
 
         $transactionname = [
             'income' => 'Income',
@@ -67,7 +68,7 @@ class MethodController extends Controller
 
         $balances = [
             'daily' => Transaction::whereBetween('created_at', [Carbon::now()->startOfDay(), Carbon::now()->endOfDay()])->sum('amount'),
-            'weekly' => Transaction::whereBetween('created_at', [Carbon::now()->startOfWeek(), Carbon::now()->endOfWeek()])->sum('amount'),
+            'weekly' => Transaction::whereBetween('created_at', [$weekStart, $weekEnd])->sum('amount'),
             'quarter' => Transaction::whereBetween('created_at', [Carbon::now()->startOfQuarter(), Carbon::now()->endOfQuarter()])->sum('amount'),
             'monthly' => Transaction::whereBetween('created_at', [Carbon::now()->startOfMonth(), Carbon::now()->endOfMonth()])->sum('amount'),
             'annual' => Transaction::whereBetween('created_at', [Carbon::now()->startOfYear(), Carbon::now()->endOfYear()])->sum('amount'),
