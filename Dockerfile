@@ -1,4 +1,4 @@
-FROM php:7.4-apache
+FROM php:8.5-apache
 
 ARG HOST_UID=1000
 ARG HOST_GID=1000

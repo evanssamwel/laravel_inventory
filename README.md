@@ -36,7 +36,7 @@ purchasing, sales, customers, and financial transactions.
 
 ## Run with Docker
 
-This development setup runs the Laravel 7 app on PHP 7.4 with MariaDB. It uses
+This development setup runs the Laravel 13 app on PHP 8.5 with MariaDB. It uses
 Linux host networking and binds the web app to `127.0.0.1:8000` and MariaDB to
 `127.0.0.1:3307`.
 

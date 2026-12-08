@@ -22,7 +22,7 @@ class CreateClientsTableMigration extends Migration
             $table->string('phone')->nullable();
             $table->timestamp('last_purchase')->nullable();
             $table->unsignedInteger('total_purchases')->default(0);
-            $table->unsignedDecimal('total_paid')->default(0.00);
+            $table->decimal('total_paid', 8, 2)->unsigned()->default(0.00);
             $table->timestamps();
             $table->softDeletes();
         });
