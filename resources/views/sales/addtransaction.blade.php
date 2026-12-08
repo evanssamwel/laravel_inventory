@@ -7,11 +7,11 @@
                 <div class="card">
                     <div class="card-header">
                         <div class="row align-items-center">
-                            <div class="col-8">
+                            <div class="col-12 col-sm-7">
                                 <h3 class="mb-0">New Transaction</h3>
                             </div>
-                            <div class="col-4 text-right">
-                                <a href="{{ route('sales.show', $sale) }}" class="btn btn-sm btn-primary">Volver a la venta</a>
+                            <div class="col-12 col-sm-5 text-sm-right">
+                                <a href="{{ route('sales.show', $sale) }}" class="btn btn-sm btn-primary">Back to sale</a>
                             </div>
                         </div>
                     </div>
@@ -35,11 +35,11 @@
                                             @endif
                                         @endforeach
                                     </select>
-                                    @include('alerts.feedback', ['field' => 'payment_method_id'])
+                                    @include('alerts.feedback', ['field' => 'type'])
                                 </div>
                                 <div class="form-group{{ $errors->has('payment_method_id') ? ' has-danger' : '' }}">
-                                    <label class="form-control-label" for="input-method">Payment Method</label>
-                                    <select name="payment_method_id" id="input-method" class="form-select form-control-alternative{{ $errors->has('payment_method_id') ? ' is-invalid' : '' }}" required>
+                                    <label class="form-control-label" for="input-payment-method">Payment Method</label>
+                                    <select name="payment_method_id" id="input-payment-method" class="form-select form-control-alternative{{ $errors->has('payment_method_id') ? ' is-invalid' : '' }}" required>
                                         @foreach ($payment_methods as $payment_method)
                                             @if($payment_method['id'] == old('payment_method_id'))
                                                 <option value="{{$payment_method['id']}}" selected>{{$payment_method['name']}}</option>
@@ -82,4 +82,4 @@
             select: '.form-select'
         })
     </script>
-@endpush('js')
+@endpush

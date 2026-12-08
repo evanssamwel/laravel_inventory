@@ -10,12 +10,13 @@ purchasing, sales, customers, and financial transactions.
 ### Features
 
 - **Product catalog:** Organize products by category and track available and
-  defective stock.
+  defective stock. Export the product catalog and current stock to CSV.
 - **Purchasing and receiving:** Record providers and receipts, add received
   quantities, and finalize receipts to update stock.
 - **Sales:** Create sales for clients, add products and transactions, and
   finalize sales. Finalization checks stock availability, deducts sold
-  quantities, and updates the client's balance.
+  quantities, and updates the client's balance without applying stock changes
+  more than once.
 - **Financial tracking:** Record income, expenses, client payments, and
   transfers between payment methods. Review balances by payment method.
 - **Dashboard and reports:** View pending sales, recent transactions, income
@@ -73,3 +74,12 @@ Open [http://127.0.0.1:8000](http://127.0.0.1:8000). Stop the app with
 The database passwords in `compose.yaml` are for local development only. Set
 `INVENTORY_DB_PASSWORD` and `INVENTORY_DB_ROOT_PASSWORD` in the environment
 before starting Compose if you want to use different values.
+
+## Run tests
+
+The test suite uses an in-memory SQLite database and does not modify the
+development MariaDB data:
+
+```sh
+dc exec --user www-data app vendor/bin/phpunit --no-coverage
+```

@@ -6,10 +6,10 @@
             <div class="card ">
                 <div class="card-header">
                     <div class="row">
-                        <div class="col-8">
+                        <div class="col-12 col-sm-7">
                             <h4 class="card-title">Income</h4>
                         </div>
-                        <div class="col-4 text-right">
+                        <div class="col-12 col-sm-5 text-sm-right">
                             <a href="{{ route('transactions.create', ['type' => 'income']) }}" class="btn btn-sm btn-primary">Register Income</a>
                         </div>
                     </div>
@@ -17,8 +17,8 @@
                 <div class="card-body">
                     @include('alerts.success')
 
-                    <div class="">
-                        <table class="table tablesorter " id="">
+                    <div class="table-responsive">
+                        <table class="table tablesorter">
                             <thead class=" text-primary">
                                 <th scope="col">Date</th>
                                 <th scope="col">Title</th>
@@ -28,14 +28,13 @@
                                 <th scope="col"></th>
                             </thead>
                             <tbody>
-                                @foreach ($transactions as $transaction)
+                                @forelse ($transactions as $transaction)
                                     <tr>
                                         <td> {{ date('d-m-y', strtotime($transaction->created_at)) }}</td>
                                         <td> {{ $transaction->title }}</td>
                                         <td><a href="{{ route('methods.show', $transaction->method) }}">{{ $transaction->method->name }}</a></td>
                                         <td>{{ format_money($transaction->amount) }}</td>
                                         <td>{{ $transaction->reference }}</td>
-                                        <td></td>
                                         <td class="td-actions text-right">
                                             @if ($transaction->sale_id)
                                                 <a href="{{ route('sales.show', $transaction->sale_id) }}" class="btn btn-link" data-toggle="tooltip" data-placement="bottom" title="More Details">
@@ -55,7 +54,11 @@
                                             @endif
                                         </td>
                                     </tr>
-                                @endforeach
+                                @empty
+                                    <tr>
+                                        <td colspan="6" class="text-center text-muted py-4">No income has been recorded yet.</td>
+                                    </tr>
+                                @endforelse
                             </tbody>
                         </table>
                     </div>

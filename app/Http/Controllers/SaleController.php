@@ -10,6 +10,7 @@ use App\SoldProduct;
 use App\Transaction;
 use App\PaymentMethod;
 use Illuminate\Http\Request;
+use Illuminate\Support\Facades\DB;
 
 class SaleController extends Controller
 {
@@ -87,25 +88,42 @@ class SaleController extends Controller
 
     public function finalize(Sale $sale)
     {
-        $sale->total_amount = $sale->products->sum('total_amount');
+        return DB::transaction(function () use ($sale) {
+            $sale = Sale::whereKey($sale->getKey())->lockForUpdate()->firstOrFail();
 
-        foreach ($sale->products as $sold_product) {
-            $product_name = $sold_product->product->name;
-            $product_stock = $sold_product->product->stock;
-            if($sold_product->qty > $product_stock) return back()->withError("The product '$product_name' does not have enough stock. Only has $product_stock units.");
-        }
+            if ($sale->finalized_at) {
+                return back()->withStatus('Sale has already been completed.');
+            }
 
-        foreach ($sale->products as $sold_product) {
-            $sold_product->product->stock -= $sold_product->qty;
-            $sold_product->product->save();
-        }
+            $soldProducts = $sale->products()->get();
+            $lockedProducts = [];
 
-        $sale->finalized_at = Carbon::now()->toDateTimeString();
-        $sale->client->balance -= $sale->total_amount;
-        $sale->save();
-        $sale->client->save();
+            foreach ($soldProducts->groupBy('product_id') as $productId => $items) {
+                $product = Product::whereKey($productId)->lockForUpdate()->firstOrFail();
+                $quantity = $items->sum('qty');
 
-        return back()->withStatus('The sale has been successfully completed.');
+                if ($quantity > $product->stock) {
+                    return back()->withError("The product '{$product->name}' does not have enough stock. Only has {$product->stock} units.");
+                }
+
+                $lockedProducts[] = [$product, $quantity];
+            }
+
+            foreach ($lockedProducts as [$product, $quantity]) {
+                $product->stock -= $quantity;
+                $product->save();
+            }
+
+            $sale->total_amount = $soldProducts->sum('total_amount');
+            $sale->finalized_at = Carbon::now()->toDateTimeString();
+            $sale->save();
+
+            $client = Client::whereKey($sale->client_id)->lockForUpdate()->firstOrFail();
+            $client->balance -= $sale->total_amount;
+            $client->save();
+
+            return back()->withStatus('The sale has been successfully completed.');
+        });
     }
 
     public function addproduct(Sale $sale)

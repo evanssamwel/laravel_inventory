@@ -20,6 +20,8 @@ Route::get('/', 'HomeController@index')->name('home')->middleware('auth');
 
 Route::group(['middleware' => 'auth'], function () {
 
+    Route::get('inventory/products/export', 'ProductController@export')->name('products.export');
+
     Route::resources([
         'users' => 'UserController',
         'providers' => 'ProviderController',

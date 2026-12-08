@@ -6,10 +6,10 @@
             <div class="card ">
                 <div class="card-header">
                     <div class="row">
-                        <div class="col-8">
+                        <div class="col-12 col-sm-7">
                             <h4 class="card-title">Categories</h4>
                         </div>
-                        <div class="col-4 text-right">
+                        <div class="col-12 col-sm-5 text-sm-right">
                             <a href="{{ route('categories.create') }}" class="btn btn-sm btn-primary">New Category</a>
                         </div>
                     </div>

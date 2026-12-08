@@ -6,10 +6,10 @@
             <div class="card ">
                 <div class="card-header">
                     <div class="row">
-                        <div class="col-8">
+                        <div class="col-12 col-sm-7">
                             <h4 class="card-title">Expenses</h4>
                         </div>
-                        <div class="col-4 text-right">
+                        <div class="col-12 col-sm-5 text-sm-right">
                             <a href="{{ route('transactions.create', ['type' => 'expense']) }}" class="btn btn-sm btn-primary">Register Expense</a>
                         </div>
                     </div>
@@ -17,8 +17,8 @@
                 <div class="card-body">
                     @include('alerts.success')
 
-                    <div class="">
-                        <table class="table tablesorter " id="">
+                    <div class="table-responsive">
+                        <table class="table tablesorter">
                             <thead class=" text-primary">
                                 <th scope="col">Date</th>
                                 <th scope="col">Title</th>
@@ -28,7 +28,7 @@
                                 <th scope="col"></th>
                             </thead>
                             <tbody>
-                                @foreach ($transactions as $transaction)
+                                @forelse ($transactions as $transaction)
                                     <tr>
                                         <td> {{ date('d-m-y', strtotime($transaction->created_at)) }}</td>
                                         <td> {{ $transaction->title }}</td>
@@ -53,7 +53,12 @@
                                                 </form>
                                             @endif
                                         </td>
-                                @endforeach
+                                    </tr>
+                                @empty
+                                    <tr>
+                                        <td colspan="6" class="text-center text-muted py-4">No expenses have been recorded yet.</td>
+                                    </tr>
+                                @endforelse
                             </tbody>
                         </table>
                     </div>

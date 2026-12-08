@@ -9,11 +9,11 @@
             <div class="card ">
                 <div class="card-header">
                     <div class="row">
-                        <div class="col-8">
+                        <div class="col-12 col-sm-7">
                             <h4 class="card-title">Receipt Summary</h4>
                         </div>
                         @if (!$receipt->finalized_at)
-                            <div class="col-4 text-right">
+                            <div class="col-12 col-sm-5 text-sm-right">
                                 @if ($receipt->products->count() === 0)
                                     <form action="{{ route('receipts.destroy', $receipt) }}" method="post" class="d-inline">
                                         @csrf
@@ -23,7 +23,7 @@
                                         </button>
                                     </form>
                                 @else
-                                    <button type="button" class="btn btn-sm btn-primary" onclick="confirm('ATTENTION: At the end of this receipt you will not be able to load more products in it.') ? window.location.replace('{{ route('receipts.finalize', $receipt) }}') : ''">
+                                    <button type="button" class="btn btn-sm btn-primary" onclick="confirm('Finalize this receipt? Its stock will be added to inventory and the receipt can no longer be changed.') ? window.location.replace('{{ route('receipts.finalize', $receipt) }}') : ''">
                                         Finalize Receipt
                                     </button>
                                 @endif
@@ -32,6 +32,7 @@
                     </div>
                 </div>
                 <div class="card-body">
+                    <div class="table-responsive">
                     <table class="table">
                         <thead>
                             <th>ID</th>
@@ -39,8 +40,8 @@
                             <th>Title</th>
                             <th>User</th>
                             <th>Provider</th>
-                            <th>products</th>
-                            <th>Stock</th>
+                            <th>Products</th>
+                            <th>Good Stock</th>
                             <th>Defective Stock</th>
                             <th>Status</th>
                         </thead>
@@ -60,10 +61,17 @@
                                 <td>{{ $receipt->products->count() }}</td>
                                 <td>{{ $receipt->products->sum('stock') }}</td>
                                 <td>{{ $receipt->products->sum('stock_defective') }}</td>
-                                <td>{!! $receipt->finalized_at ? 'Finalized' : '<span style="color:red; font-weight:bold;">TO FINALIZE</span>' !!}</td>
+                                <td>
+                                    @if ($receipt->finalized_at)
+                                        <span class="badge badge-success">Finalized {{ date('d M Y', strtotime($receipt->finalized_at)) }}</span>
+                                    @else
+                                        <span class="badge badge-warning">Draft</span>
+                                    @endif
+                                </td>
                             </tr>
                         </tbody>
                     </table>
+                    </div>
                 </div>
 
             </div>
@@ -74,17 +82,18 @@
             <div class="card">
                 <div class="card-header">
                     <div class="row">
-                        <div class="col-8">
-                            <h4 class="card-title">products: {{ $receipt->products->count() }}</h4>
+                        <div class="col-12 col-sm-7">
+                            <h4 class="card-title">Products - {{ $receipt->products->count() }} items</h4>
                         </div>
                         @if (!$receipt->finalized_at)
-                            <div class="col-4 text-right">
+                            <div class="col-12 col-sm-5 text-sm-right">
                                 <a href="{{ route('receipts.product.add', ['receipt' => $receipt]) }}" class="btn btn-sm btn-primary">Add</a>
                             </div>
                         @endif
                     </div>
                 </div>
                 <div class="card-body">
+                    <div class="table-responsive">
                     <table class="table">
                         <thead>
                             <th>Category</th>
@@ -95,7 +104,7 @@
                             <th></th>
                         </thead>
                         <tbody>
-                            @foreach ($receipt->products as $received_product)
+                            @forelse ($receipt->products as $received_product)
                                 <tr>
                                     <td><a href="{{ route('categories.show', $received_product->product->category) }}">{{ $received_product->product->category->name }}</a></td>
                                     <td><a href="{{ route('products.show', $received_product->product) }}">{{ $received_product->product->name }}</a></td>
@@ -104,22 +113,27 @@
                                     <td>{{ $received_product->stock + $received_product->stock_defective }}</td>
                                     <td class="td-actions text-right">
                                         @if(!$receipt->finalized_at)
-                                            <a href="{{ route('receipts.product.edit', ['receipt' => $receipt, 'receivedproduct' => $received_product]) }}" class="btn btn-link" data-toggle="tooltip" data-placement="bottom" title="Edit Pedido">
+                                            <a href="{{ route('receipts.product.edit', ['receipt' => $receipt, 'receivedproduct' => $received_product]) }}" class="btn btn-link" data-toggle="tooltip" data-placement="bottom" title="Edit product">
                                                 <i class="tim-icons icon-pencil"></i>
                                             </a>
                                             <form action="{{ route('receipts.product.destroy', ['receipt' => $receipt, 'receivedproduct' => $received_product]) }}" method="post" class="d-inline">
                                                 @csrf
                                                 @method('delete')
-                                                <button type="button" class="btn btn-link" data-toggle="tooltip" data-placement="bottom" title="Delete Pedido" onclick="confirm('Estás seguro que quieres eliminar este producto?') ? this.parentElement.submit() : ''">
+                                                <button type="button" class="btn btn-link" data-toggle="tooltip" data-placement="bottom" title="Remove product" onclick="confirm('Remove this product from the receipt?') ? this.parentElement.submit() : ''">
                                                     <i class="tim-icons icon-simple-remove"></i>
                                                 </button>
                                             </form>
                                         @endif
                                     </td>
                                 </tr>
-                            @endforeach
+                            @empty
+                                <tr>
+                                    <td colspan="6" class="text-center text-muted py-4">No products have been added to this receipt yet.</td>
+                                </tr>
+                            @endforelse
                         </tbody>
                     </table>
+                    </div>
                 </div>
             </div>
         </div>

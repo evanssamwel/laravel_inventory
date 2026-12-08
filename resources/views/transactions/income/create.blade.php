@@ -7,11 +7,11 @@
                 <div class="card">
                     <div class="card-header">
                         <div class="row align-items-center">
-                            <div class="col-8">
+                            <div class="col-12 col-sm-7">
                                 <h3 class="mb-0">New Income</h3>
                             </div>
-                            <div class="col-4 text-right">
-                                <a href="{{ route('transactions.type', ['type' => 'income']) }}" class="btn btn-sm btn-primary">Back to List</a>
+                            <div class="col-12 col-sm-5 text-sm-right">
+                                <a href="{{ route('transactions.type', ['type' => 'income']) }}" class="btn btn-sm btn-primary">Back to income</a>
                             </div>
                         </div>
                     </div>

@@ -6,11 +6,11 @@
                 <div class="card">
                     <div class="card-header">
                         <div class="row align-items-center">
-                            <div class="col-8">
+                            <div class="col-12 col-sm-7">
                                 <h3 class="mb-0">Add Product</h3>
                             </div>
-                            <div class="col-4 text-right">
-                                <a href="{{ route('sales.show', [$sale->id]) }}" class="btn btn-sm btn-primary">Back to List</a>
+                            <div class="col-12 col-sm-5 text-sm-right">
+                                <a href="{{ route('sales.show', [$sale->id]) }}" class="btn btn-sm btn-primary">Back to sale</a>
                             </div>
                         </div>
                     </div>
@@ -34,22 +34,21 @@
                                     @include('alerts.feedback', ['field' => 'product_id'])
                                 </div>
 
-                                <div class="form-group{{ $errors->has('product_id') ? ' has-danger' : '' }}">
+                                <div class="form-group{{ $errors->has('price') ? ' has-danger' : '' }}">
                                     <label class="form-control-label" for="input-price">Price per Unit</label>
-                                    <input type="number" name="price" id="input-price" step=".01" class="form-control form-control-alternative{{ $errors->has('product_id') ? ' is-invalid' : '' }}" value="0" required>
-                                    @include('alerts.feedback', ['field' => 'product_id'])
+                                    <input type="number" min="0" name="price" id="input-price" step="0.01" class="form-control form-control-alternative{{ $errors->has('price') ? ' is-invalid' : '' }}" value="{{ old('price', 0) }}" required>
+                                    @include('alerts.feedback', ['field' => 'price'])
                                 </div>
 
-                                <div class="form-group{{ $errors->has('product_id') ? ' has-danger' : '' }}">
+                                <div class="form-group{{ $errors->has('qty') ? ' has-danger' : '' }}">
                                     <label class="form-control-label" for="input-qty">Quantity</label>
-                                    <input type="number" name="qty" id="input-qty" class="form-control form-control-alternative{{ $errors->has('product_id') ? ' is-invalid' : '' }}" value="0" required>
-                                    @include('alerts.feedback', ['field' => 'product_id'])
+                                    <input type="number" min="1" step="1" name="qty" id="input-qty" class="form-control form-control-alternative{{ $errors->has('qty') ? ' is-invalid' : '' }}" value="{{ old('qty', 1) }}" required>
+                                    @include('alerts.feedback', ['field' => 'qty'])
                                 </div>
 
-                                <div class="form-group{{ $errors->has('product_id') ? ' has-danger' : '' }}">
+                                <div class="form-group">
                                     <label class="form-control-label" for="input-total">Total Amount</label>
-                                    <input type="text" name="total_amount" id="input-total" class="form-control form-control-alternative{{ $errors->has('product_id') ? ' is-invalid' : '' }}" value="0$" disabled>
-                                    @include('alerts.feedback', ['field' => 'product_id'])
+                                    <input type="text" id="input-total" class="form-control form-control-alternative" value="0.00" disabled>
                                 </div>
 
                                 <div class="text-center">
@@ -76,7 +75,9 @@
         input_qty.addEventListener('input', updateTotal);
         input_price.addEventListener('input', updateTotal);
         function updateTotal () {
-            input_total.value = (parseInt(input_qty.value) * parseFloat(input_price.value))+"$";
+            const quantity = Number(input_qty.value) || 0;
+            const price = Number(input_price.value) || 0;
+            input_total.value = (quantity * price).toFixed(2);
         }
     </script>
 @endpush

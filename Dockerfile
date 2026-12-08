@@ -4,8 +4,8 @@ ARG HOST_UID=1000
 ARG HOST_GID=1000
 
 RUN apt-get update \
-    && apt-get install -y --no-install-recommends libzip-dev \
-    && docker-php-ext-install pdo_mysql zip \
+    && apt-get install -y --no-install-recommends libsqlite3-dev libzip-dev \
+    && docker-php-ext-install pdo_mysql pdo_sqlite zip \
     && a2enmod rewrite \
     && sed -ri 's!/var/www/html!${APACHE_DOCUMENT_ROOT}!g' /etc/apache2/sites-available/*.conf \
     && sed -i 's/^Listen 80$/Listen 127.0.0.1:8000/' /etc/apache2/ports.conf \

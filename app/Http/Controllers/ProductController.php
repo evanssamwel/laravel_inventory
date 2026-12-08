@@ -20,6 +20,43 @@ class ProductController extends Controller
         return view('inventory.products.index', compact('products'));
     }
 
+    public function export()
+    {
+        return response()->streamDownload(function () {
+            $output = fopen('php://output', 'w');
+
+            if ($output === false) {
+                throw new \RuntimeException('Unable to open the CSV output stream.');
+            }
+
+            fwrite($output, "\xEF\xBB\xBF");
+            fputcsv($output, ['ID', 'Category', 'Product', 'Description', 'Base Price', 'Good Stock', 'Defective Stock'], ',', '"', '');
+
+            Product::with('category')->orderBy('id')->chunk(500, function ($products) use ($output) {
+                foreach ($products as $product) {
+                    fputcsv($output, [
+                        $product->id,
+                        $this->safeCsvText($product->category->name),
+                        $this->safeCsvText($product->name),
+                        $this->safeCsvText($product->description),
+                        number_format((float) $product->price, 2, '.', ''),
+                        $product->stock,
+                        $product->stock_defective,
+                    ], ',', '"', '');
+                }
+            });
+
+            fclose($output);
+        }, 'inventory-products.csv', ['Content-Type' => 'text/csv; charset=UTF-8']);
+    }
+
+    private function safeCsvText($value)
+    {
+        $value = (string) $value;
+
+        return preg_match('/^[\t\r\n ]*[=+\-@]/', $value) ? "'".$value : $value;
+    }
+
     /**
      * Show the form for creating a new resource.
      *

@@ -6,10 +6,10 @@
             <div class="card ">
                 <div class="card-header">
                 <div class="row">
-                        <div class="col-8">
+                        <div class="col-12 col-sm-7">
                             <h4 class="card-title">Transactions</h4>
                         </div>
-                        <div class="col-4 text-right">
+                        <div class="col-12 col-sm-5 text-sm-right">
                             <button type="button" class="btn btn-sm btn-primary" data-toggle="modal" data-target="#transactionModal">
                                 New Transaction
                             </button>
@@ -19,8 +19,8 @@
                 <div class="card-body">
                     @include('alerts.success')
 
-                    <div class="">
-                        <table class="table tablesorter " id="">
+                    <div class="table-responsive">
+                        <table class="table tablesorter">
                             <thead class=" text-primary">
                                 <th>Date</th>
                                 <th>Type</th>
@@ -34,7 +34,7 @@
                                 <th></th>
                             </thead>
                             <tbody>
-                                @foreach ($transactions as $transaction)
+                                @forelse ($transactions as $transaction)
                                     <tr>
                                         <td>{{ date('d-m-y', strtotime($transaction->created_at)) }}</td>
                                         <td>
@@ -88,7 +88,11 @@
                                             @endif
                                         </td>
                                     </tr>
-                                @endforeach
+                                @empty
+                                    <tr>
+                                        <td colspan="10" class="text-center text-muted py-4">No transactions yet. Create an income, expense, sale, or transfer to get started.</td>
+                                    </tr>
+                                @endforelse
                             </tbody>
                         </table>
                     </div>
@@ -111,12 +115,12 @@
                     </button>
                 </div>
                 <div class="modal-body">
-                    <div class="d-flex justify-content-between">
-                        <a href="{{ route('transactions.create', ['type' => 'payment']) }}" class="btn btn-sm btn-primary">Payment</a>
-                        <a href="{{ route('transactions.create', ['type' => 'income']) }}" class="btn btn-sm btn-primary">Income</a>
-                        <a href="{{ route('transactions.create', ['type' => 'expense']) }}" class="btn btn-sm btn-primary">Expense</a>
-                        <a href="{{ route('sales.create') }}" class="btn btn-sm btn-primary">Sale</a>
-                        <a href="{{ route('transfer.create') }}" class="btn btn-sm btn-primary">Transfer</a>
+                    <div class="d-flex flex-column flex-sm-row flex-wrap">
+                        <a href="{{ route('transactions.create', ['type' => 'payment']) }}" class="btn btn-sm btn-primary mr-sm-2 mb-2">Payment</a>
+                        <a href="{{ route('transactions.create', ['type' => 'income']) }}" class="btn btn-sm btn-primary mr-sm-2 mb-2">Income</a>
+                        <a href="{{ route('transactions.create', ['type' => 'expense']) }}" class="btn btn-sm btn-primary mr-sm-2 mb-2">Expense</a>
+                        <a href="{{ route('sales.create') }}" class="btn btn-sm btn-primary mr-sm-2 mb-2">Sale</a>
+                        <a href="{{ route('transfer.create') }}" class="btn btn-sm btn-primary mb-2">Transfer</a>
                     </div>
                 </div>
             </div>

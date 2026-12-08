@@ -8,11 +8,11 @@
             <div class="card ">
                 <div class="card-header">
                     <div class="row">
-                        <div class="col-8">
+                        <div class="col-12 col-sm-7">
                             <h4 class="card-title">Sale Summary</h4>
                         </div>
                         @if (!$sale->finalized_at)
-                            <div class="col-4 text-right">
+                            <div class="col-12 col-sm-5 text-sm-right">
                                 @if ($sale->products->count() == 0)
                                     <form action="{{ route('sales.destroy', $sale) }}" method="post" class="d-inline">
                                         @csrf
@@ -22,7 +22,7 @@
                                         </button>
                                     </form>
                                 @else
-                                    <button type="button" class="btn btn-sm btn-primary" onclick="confirm('ATTENTION: The transactions of this sale do not seem to coincide with the cost of the products, do you want to finalize it? Your records cannot be modified from now on.') ? window.location.replace('{{ route('sales.finalize', $sale) }}') : ''">
+                                    <button type="button" class="btn btn-sm btn-primary" onclick="confirm('Finalize this sale? Its products will be deducted from stock and the sale can no longer be changed.') ? window.location.replace('{{ route('sales.finalize', $sale) }}') : ''">
                                         Finalize Sale
                                     </button>
                                 @endif
@@ -31,14 +31,15 @@
                     </div>
                 </div>
                 <div class="card-body">
+                    <div class="table-responsive">
                     <table class="table">
                         <thead>
                             <th>ID</th>
                             <th>Date</th>
                             <th>User</th>
                             <th>Client</th>
-                            <th>products</th>
-                            <th>Total Stock</th>
+                            <th>Products</th>
+                            <th>Units Sold</th>
                             <th>Total Cost</th>
                             <th>Status</th>
                         </thead>
@@ -51,10 +52,19 @@
                                 <td>{{ $sale->products->count() }}</td>
                                 <td>{{ $sale->products->sum('qty') }}</td>
                                 <td>{{ format_money($sale->products->sum('total_amount')) }}</td>
-                                <td>{!! $sale->finalized_at ? 'Completed at<br>'.date('d-m-y', strtotime($sale->finalized_at)) : (($sale->products->count() > 0) ? 'TO FINALIZE' : 'ON HOLD') !!}</td>
+                                <td>
+                                    @if ($sale->finalized_at)
+                                        <span class="badge badge-success">Finalized {{ date('d M Y', strtotime($sale->finalized_at)) }}</span>
+                                    @elseif ($sale->products->count() > 0)
+                                        <span class="badge badge-warning">Ready to finalize</span>
+                                    @else
+                                        <span class="badge badge-secondary">On hold</span>
+                                    @endif
+                                </td>
                             </tr>
                         </tbody>
                     </table>
+                    </div>
                 </div>
 
             </div>
@@ -65,17 +75,18 @@
             <div class="card">
                 <div class="card-header">
                     <div class="row">
-                        <div class="col-8">
-                            <h4 class="card-title">products: {{ $sale->products->sum('qty') }}</h4>
+                        <div class="col-12 col-sm-7">
+                            <h4 class="card-title">Products - {{ $sale->products->sum('qty') }} units</h4>
                         </div>
                         @if (!$sale->finalized_at)
-                            <div class="col-4 text-right">
+                            <div class="col-12 col-sm-5 text-sm-right">
                                 <a href="{{ route('sales.product.add', ['sale' => $sale->id]) }}" class="btn btn-sm btn-primary">Add</a>
                             </div>
                         @endif
                     </div>
                 </div>
                 <div class="card-body">
+                    <div class="table-responsive">
                     <table class="table">
                         <thead>
                             <th>ID</th>
@@ -87,7 +98,7 @@
                             <th></th>
                         </thead>
                         <tbody>
-                            @foreach ($sale->products as $sold_product)
+                            @forelse ($sale->products as $sold_product)
                                 <tr>
                                     <td>{{ $sold_product->product->id }}</td>
                                     <td><a href="{{ route('categories.show', $sold_product->product->category) }}">{{ $sold_product->product->category->name }}</a></td>
@@ -97,22 +108,27 @@
                                     <td>{{ format_money($sold_product->total_amount) }}</td>
                                     <td class="td-actions text-right">
                                         @if(!$sale->finalized_at)
-                                            <a href="{{ route('sales.product.edit', ['sale' => $sale, 'soldproduct' => $sold_product]) }}" class="btn btn-link" data-toggle="tooltip" data-placement="bottom" title="Edit Pedido">
+                                            <a href="{{ route('sales.product.edit', ['sale' => $sale, 'soldproduct' => $sold_product]) }}" class="btn btn-link" data-toggle="tooltip" data-placement="bottom" title="Edit product">
                                                 <i class="tim-icons icon-pencil"></i>
                                             </a>
                                             <form action="{{ route('sales.product.destroy', ['sale' => $sale, 'soldproduct' => $sold_product]) }}" method="post" class="d-inline">
                                                 @csrf
                                                 @method('delete')
-                                                <button type="button" class="btn btn-link" data-toggle="tooltip" data-placement="bottom" title="Delete Pedido" onclick="confirm('Estás seguro que quieres eliminar este pedido de producto/s? Su registro será eliminado de esta venta.') ? this.parentElement.submit() : ''">
+                                                <button type="button" class="btn btn-link" data-toggle="tooltip" data-placement="bottom" title="Remove product" onclick="confirm('Remove this product from the sale?') ? this.parentElement.submit() : ''">
                                                     <i class="tim-icons icon-simple-remove"></i>
                                                 </button>
                                             </form>
                                         @endif
                                     </td>
                                 </tr>
-                            @endforeach
+                            @empty
+                                <tr>
+                                    <td colspan="7" class="text-center text-muted py-4">No products have been added to this sale yet.</td>
+                                </tr>
+                            @endforelse
                         </tbody>
                     </table>
+                    </div>
                 </div>
             </div>
         </div>

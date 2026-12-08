@@ -6,10 +6,10 @@
             <div class="card">
                 <div class="card-header">
                     <div class="row">
-                        <div class="col-8">
+                        <div class="col-12 col-sm-7">
                             <h4 class="card-title">Transaction Statistics</h4>
                         </div>
-                        <div class="col-4 text-right">
+                        <div class="col-12 col-sm-5 text-sm-right">
                             <a href="{{ route('transactions.index') }}" class="btn btn-sm btn-primary">
                                 View Transactions
                             </a>
@@ -53,10 +53,10 @@
             <div class="card card-tasks">
                 <div class="card-header">
                     <div class="row">
-                        <div class="col-8">
+                        <div class="col-12 col-sm-7">
                             <h4 class="card-title">Pending Balances</h4>
                         </div>
-                        <div class="col-4 text-right">
+                        <div class="col-12 col-sm-5 text-sm-right">
                             <a href="{{ route('clients.index') }}" class="btn btn-sm btn-primary">View Clients</a>
                         </div>
                     </div>
@@ -107,10 +107,10 @@
             <div class="card card-tasks">
                 <div class="card-header">
                     <div class="row">
-                        <div class="col-8">
+                        <div class="col-12 col-sm-7">
                             <h4 class="card-title">Statistics by Methods</h4>
                         </div>
-                        <div class="col-4 text-right">
+                        <div class="col-12 col-sm-5 text-sm-right">
                             <a href="{{ route('methods.index') }}" class="btn btn-sm btn-primary">View Methods</a>
                         </div>
                     </div>
@@ -150,10 +150,10 @@
         <div class="card">
             <div class="card-header">
                 <div class="row">
-                    <div class="col-8">
+                    <div class="col-12 col-sm-7">
                         <h4 class="card-title">Sales Statistics</h4>
                     </div>
-                    <div class="col-4 text-right">
+                    <div class="col-12 col-sm-5 text-sm-right">
                         <a href="{{ route('sales.index') }}" class="btn btn-sm btn-primary">View Sales</a>
                     </div>
                 </div>

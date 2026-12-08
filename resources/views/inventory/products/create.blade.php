@@ -7,10 +7,10 @@
                 <div class="card">
                     <div class="card-header">
                         <div class="row align-items-center">
-                            <div class="col-8">
+                            <div class="col-12 col-sm-7">
                                 <h3 class="mb-0">New Product</h3>
                             </div>
-                            <div class="col-4 text-right">
+                            <div class="col-12 col-sm-5 text-sm-right">
                                 <a href="{{ route('products.index') }}" class="btn btn-sm btn-primary">Back to List</a>
                             </div>
                         </div>
@@ -28,10 +28,10 @@
                                 </div>
 
                                 <div class="form-group{{ $errors->has('product_category_id') ? ' has-danger' : '' }}">
-                                    <label class="form-control-label" for="input-name">Category</label>
-                                    <select name="product_category_id" id="input-category" class="form-select form-control-alternative{{ $errors->has('name') ? ' is-invalid' : '' }}" required>
+                                    <label class="form-control-label" for="input-category">Category</label>
+                                    <select name="product_category_id" id="input-category" class="form-select form-control-alternative{{ $errors->has('product_category_id') ? ' is-invalid' : '' }}" required>
                                         @foreach ($categories as $category)
-                                            @if($category['id'] == old('document'))
+                                            @if($category['id'] == old('product_category_id'))
                                                 <option value="{{$category['id']}}" selected>{{$category['name']}}</option>
                                             @else
                                                 <option value="{{$category['id']}}">{{$category['name']}}</option>
@@ -47,24 +47,24 @@
                                     @include('alerts.feedback', ['field' => 'description'])
                                 </div>
                                 <div class="row">
-                                    <div class="col-4">                                    
+                                    <div class="col-12 col-sm-4">
                                         <div class="form-group{{ $errors->has('stock') ? ' has-danger' : '' }}">
                                             <label class="form-control-label" for="input-stock">Stock</label>
-                                            <input type="number" name="stock" id="input-stock" class="form-control form-control-alternative" placeholder="Stock" value="{{ old('stock') }}" required>
+                                            <input type="number" min="0" step="1" name="stock" id="input-stock" class="form-control form-control-alternative" placeholder="Good stock" value="{{ old('stock') }}" required>
                                             @include('alerts.feedback', ['field' => 'stock'])
                                         </div>
                                     </div>                            
-                                    <div class="col-4">                                    
+                                    <div class="col-12 col-sm-4">
                                         <div class="form-group{{ $errors->has('stock_defective') ? ' has-danger' : '' }}">
                                             <label class="form-control-label" for="input-stock_defective">Defective Stock</label>
-                                            <input type="number" name="stock_defective" id="input-stock_defective" class="form-control form-control-alternative" placeholder="Defective Stock" value="{{ old('stock_defective') }}" required>
+                                            <input type="number" min="0" step="1" name="stock_defective" id="input-stock_defective" class="form-control form-control-alternative" placeholder="Defective stock" value="{{ old('stock_defective') }}" required>
                                             @include('alerts.feedback', ['field' => 'stock_defective'])
                                         </div>
                                     </div>
-                                    <div class="col-4">                                    
+                                    <div class="col-12 col-sm-4">
                                         <div class="form-group{{ $errors->has('price') ? ' has-danger' : '' }}">
                                             <label class="form-control-label" for="input-price">Price</label>
-                                            <input type="number" step=".01" name="price" id="input-price" class="form-control form-control-alternative" placeholder="Price" value="{{ old('price') }}" required>
+                                            <input type="number" min="0" step="0.01" name="price" id="input-price" class="form-control form-control-alternative" placeholder="Base price" value="{{ old('price') }}" required>
                                             @include('alerts.feedback', ['field' => 'price'])
                                         </div>
                                     </div>                            

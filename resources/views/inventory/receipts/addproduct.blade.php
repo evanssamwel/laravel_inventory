@@ -6,10 +6,10 @@
                 <div class="card">
                     <div class="card-header">
                         <div class="row align-items-center">
-                            <div class="col-8">
+                            <div class="col-12 col-sm-7">
                                 <h3 class="mb-0">Add Product</h3>
                             </div>
-                            <div class="col-4 text-right">
+                            <div class="col-12 col-sm-5 text-sm-right">
                                 <a href="{{ route('receipts.show', $receipt) }}" class="btn btn-sm btn-primary">Back to List</a>
                             </div>
                         </div>

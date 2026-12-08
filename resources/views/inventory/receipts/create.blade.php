@@ -8,11 +8,11 @@
                 <div class="card">
                     <div class="card-header">
                         <div class="row align-items-center">
-                            <div class="col-8">
+                            <div class="col-12 col-sm-7">
                                 <h3 class="mb-0">New Receipt</h3>
                             </div>
-                            <div class="col-4 text-right">
-                                <a href="{{ route('receipts.index') }}" class="btn btn-sm btn-primary">Back to List</a>
+                            <div class="col-12 col-sm-5 text-sm-right">
+                                <a href="{{ route('receipts.index') }}" class="btn btn-sm btn-primary">Back to receipts</a>
                             </div>
                         </div>
                     </div>
@@ -30,9 +30,9 @@
                                     @include('alerts.feedback', ['field' => 'title'])
                                 </div>
 
-                                <div class="form-group{{ $errors->has('client_id') ? ' has-danger' : '' }}">
+                                <div class="form-group{{ $errors->has('provider_id') ? ' has-danger' : '' }}">
                                     <label class="form-control-label" for="input-provider">Provider</label>
-                                    <select name="provider_id" id="input-provider" class="form-select form-control-alternative{{ $errors->has('client') ? ' is-invalid' : '' }}">
+                                    <select name="provider_id" id="input-provider" class="form-select form-control-alternative{{ $errors->has('provider_id') ? ' is-invalid' : '' }}">
                                         <option value="">Not Specified</option>
                                         @foreach ($providers as $provider)
                                             @if($provider['id'] == old('provider_id'))
@@ -42,7 +42,7 @@
                                             @endif
                                         @endforeach
                                     </select>
-                                    @include('alerts.feedback', ['field' => 'client_id'])
+                                    @include('alerts.feedback', ['field' => 'provider_id'])
                                 </div>
 
                                 <div class="text-center">

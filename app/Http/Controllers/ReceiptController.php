@@ -9,6 +9,7 @@ use App\Product;
 use Carbon\Carbon;
 use App\ReceivedProduct;
 use Illuminate\Http\Request;
+use Illuminate\Support\Facades\DB;
 
 class ReceiptController extends Controller
 {
@@ -87,16 +88,27 @@ class ReceiptController extends Controller
      */
     public function finalize(Receipt $receipt)
     {
-        $receipt->finalized_at = Carbon::now()->toDateTimeString();
-        $receipt->save();
+        return DB::transaction(function () use ($receipt) {
+            $receipt = Receipt::whereKey($receipt->getKey())->lockForUpdate()->firstOrFail();
 
-        foreach($receipt->products as $receivedproduct) {
-            $receivedproduct->product->stock += $receivedproduct->stock;
-            $receivedproduct->product->stock_defective += $receivedproduct->stock_defective;
-            $receivedproduct->product->save();
-        }
+            if ($receipt->finalized_at) {
+                return back()->withStatus('Receipt has already been completed.');
+            }
 
-        return back()->withStatus('Receipt successfully completed.');
+            $receivedProducts = ReceivedProduct::where('receipt_id', $receipt->id)->get();
+
+            foreach ($receivedProducts->groupBy('product_id') as $productId => $items) {
+                $product = Product::whereKey($productId)->lockForUpdate()->firstOrFail();
+                $product->stock += $items->sum('stock');
+                $product->stock_defective += $items->sum('stock_defective');
+                $product->save();
+            }
+
+            $receipt->finalized_at = Carbon::now()->toDateTimeString();
+            $receipt->save();
+
+            return back()->withStatus('Receipt successfully completed.');
+        });
     }
 
     /**
