@@ -1,11 +1,14 @@
 # Laravel Inventory
 
-## About
+## What it does
 
 **System name:** Laravel Inventory
 
-**Purpose:** A web-based tool for managing a small business's inventory,
-purchasing, sales, customers, and financial transactions.
+**Purpose:** Laravel Inventory is an authenticated web application for small
+businesses to keep product and stock records together with purchasing, sales,
+customer balances, and financial transactions. It records how receipts and
+sales affect inventory, and provides summaries to help users monitor day-to-day
+business activity.
 
 ### Features
 
@@ -21,6 +24,8 @@ purchasing, sales, customers, and financial transactions.
   transfers between payment methods. Review balances by payment method.
 - **Dashboard and reports:** View pending sales, recent transactions, income
   and expenses, yearly activity, and inventory statistics.
+- **Responsive interface:** Use the application on phones, tablets, and
+  desktops. Wide tables scroll within their containers on smaller screens.
 - **Display preferences:** Switch between light and dark themes; the selection
   is remembered in the current browser.
 - **User and account management:** Sign in, manage users, and update account
