@@ -1,0 +1,1435 @@
+[
+  {
+    "name": "isabelle",
+    "brand": "Cristaline",
+    "categories": [
+      "en:beverages-and-beverages-preparations",
+      "en:beverages",
+      "en:waters",
+      "en:spring-waters",
+      "en:unsweetened-beverages"
+    ]
+  },
+  {
+    "name": "Pain de mie grandes tranches Seigle & Graines 500g",
+    "brand": "La Boulangère",
+    "categories": [
+      "en:plant-based-foods-and-beverages",
+      "en:plant-based-foods",
+      "en:cereals-and-potatoes",
+      "en:cereals-and-their-products",
+      "en:breads",
+      "en:sliced-breads"
+    ]
+  },
+  {
+    "name": "Pain De Mie Bio",
+    "brand": "La Boulangère, La Boulangère Bio",
+    "categories": [
+      "en:plant-based-foods-and-beverages",
+      "en:plant-based-foods",
+      "en:cereals-and-potatoes",
+      "en:cereals-and-their-products",
+      "en:breads",
+      "en:sliced-breads",
+      "en:wholemeal-breads",
+      "en:packaged-breads",
+      "en:wholemeal-sliced-breads"
+    ]
+  },
+  {
+    "name": "Fromage Blanc Nature",
+    "brand": "Milky Food Professional",
+    "categories": [
+      "en:dairies",
+      "en:fermented-foods",
+      "en:desserts",
+      "en:fermented-milk-products",
+      "en:cheeses",
+      "en:dairy-desserts",
+      "en:fermented-dairy-desserts",
+      "en:fromages-blancs-petit-suisses-and-skyr",
+      "en:plain-fermented-dairy-desserts",
+      "fr:fromages-blancs",
+      "fr:fromages-blancs-natures"
+    ]
+  },
+  {
+    "name": "Alvalle Gazpacho l'original",
+    "brand": "Alvalle",
+    "categories": [
+      "en:plant-based-foods-and-beverages",
+      "en:plant-based-foods",
+      "en:fruits-and-vegetables-based-foods",
+      "en:meals",
+      "en:soups",
+      "en:vegetable-soups",
+      "en:cold-soups",
+      "en:gazpacho"
+    ]
+  },
+  {
+    "name": "Menguy's Peanut 100%",
+    "brand": "Menguy's",
+    "categories": [
+      "en:plant-based-foods-and-beverages",
+      "en:plant-based-foods",
+      "en:legumes-and-their-products",
+      "en:spreads",
+      "en:plant-based-spreads",
+      "en:oilseed-purees",
+      "en:legume-butters",
+      "en:peanut-butters"
+    ]
+  },
+  {
+    "name": "sidi Ali",
+    "brand": "سيدي علي",
+    "categories": [
+      "en:beverages-and-beverages-preparations",
+      "en:beverages",
+      "en:waters",
+      "en:spring-waters",
+      "en:mineral-waters",
+      "en:unsweetened-beverages",
+      "en:natural-mineral-waters"
+    ]
+  },
+  {
+    "name": "cruesly mélange de noix",
+    "brand": "Quaker",
+    "categories": [
+      "en:plant-based-foods-and-beverages",
+      "en:plant-based-foods",
+      "en:breakfasts",
+      "en:cereals-and-potatoes",
+      "en:cereals-and-their-products",
+      "en:breakfast-cereals",
+      "en:mueslis",
+      "en:cereals-with-nuts",
+      "en:crunchy-cereal-clusters",
+      "en:cereal-clusters-with-nuts"
+    ]
+  },
+  {
+    "name": "Tartines craquantes au sarrasin imp",
+    "brand": "Ekibio, Le Pain des Fleurs",
+    "categories": [
+      "en:plant-based-foods-and-beverages",
+      "en:plant-based-foods",
+      "en:snacks",
+      "en:cereals-and-potatoes",
+      "en:cereals-and-their-products",
+      "en:extruded-crispbreads"
+    ]
+  },
+  {
+    "name": "Pur beurre de cacahuète",
+    "brand": "Jardin Bio étic",
+    "categories": [
+      "en:plant-based-foods-and-beverages",
+      "en:plant-based-foods",
+      "en:legumes-and-their-products",
+      "en:breakfasts",
+      "en:spreads",
+      "en:plant-based-spreads",
+      "en:sweet-spreads",
+      "en:nuts-and-their-products",
+      "en:oilseed-purees",
+      "en:legume-butters",
+      "en:nut-butters",
+      "en:peanut-butters",
+      "fr:pates-a-tartiner"
+    ]
+  },
+  {
+    "name": "nutella",
+    "brand": "Ferrero",
+    "categories": [
+      "en:breakfasts",
+      "en:spreads",
+      "en:sweet-spreads",
+      "fr:pates-a-tartiner",
+      "en:chocolate-spreads",
+      "en:hazelnut-spreads",
+      "en:cocoa-and-hazelnuts-spreads"
+    ]
+  },
+  {
+    "name": "Brioche Tranchée Bio 400g",
+    "brand": "La Boulangère",
+    "categories": [
+      "en:snacks",
+      "en:breakfasts",
+      "en:sweet-snacks",
+      "en:sweet-pastries-and-pies",
+      "en:viennoiseries",
+      "en:brioches",
+      "en:pure-butter-brioche",
+      "fr:brioches-tranchees"
+    ]
+  },
+  {
+    "name": "Edelbitter-Schokolade",
+    "brand": "Lindt",
+    "categories": [
+      "en:snacks",
+      "en:sweet-snacks",
+      "en:cocoa-and-its-products",
+      "en:chocolates",
+      "en:chocolate-bars",
+      "en:dark-chocolates",
+      "en:dark-chocolate-bars",
+      "en:extra-fine-dark-chocolates",
+      "en:Botanas",
+      "en:Cacao y sus productos",
+      "en:Chocolates negros",
+      "en:Chocolates negros extra finos",
+      "en:Snacks dulces"
+    ]
+  },
+  {
+    "name": "AUTHENTIQUE",
+    "brand": "WAZA",
+    "categories": [
+      "en:plant-based-foods-and-beverages",
+      "en:plant-based-foods",
+      "en:snacks",
+      "en:breakfasts",
+      "en:cereals-and-potatoes",
+      "en:cereals-and-their-products",
+      "en:breads",
+      "en:crispbreads",
+      "en:rusks",
+      "fr:Pain croquant"
+    ]
+  },
+  {
+    "name": "Excellence 85% cacao",
+    "brand": "Lindt",
+    "categories": [
+      "en:snacks",
+      "en:sweet-snacks",
+      "en:cocoa-and-its-products",
+      "en:chocolates",
+      "en:chocolate-bars",
+      "en:dark-chocolates",
+      "en:dark-chocolate-bars"
+    ]
+  },
+  {
+    "name": "Eau minérale naturelle",
+    "brand": "sidi ali",
+    "categories": [
+      "en:beverages-and-beverages-preparations",
+      "en:beverages",
+      "en:waters",
+      "en:spring-waters",
+      "en:mineral-waters",
+      "en:unsweetened-beverages",
+      "en:natural-mineral-waters"
+    ]
+  },
+  {
+    "name": "Carré Frais",
+    "brand": "Elle & Vire",
+    "categories": [
+      "en:dairies",
+      "en:fermented-foods",
+      "en:fermented-milk-products",
+      "en:cheeses",
+      "en:cream-cheeses",
+      "en:Fromages-à-la-crème",
+      "en:Produits-fermentés",
+      "en:Produits-laitiers-fermentés"
+    ]
+  },
+  {
+    "name": "Pain de mie Bio grandes tranches céréales & graines 500g",
+    "brand": "La boulangère bio",
+    "categories": [
+      "en:plant-based-foods-and-beverages",
+      "en:plant-based-foods",
+      "en:cereals-and-potatoes",
+      "en:cereals-and-their-products",
+      "en:breads",
+      "en:sliced-breads",
+      "en:multigrain-breads",
+      "en:multigrain-sliced-breads",
+      "en:packaged-breads"
+    ]
+  },
+  {
+    "name": "14 Maxi Tranches complet sans sucres ajoutés",
+    "brand": "Jacquet",
+    "categories": [
+      "en:plant-based-foods-and-beverages",
+      "en:plant-based-foods",
+      "en:cereals-and-potatoes",
+      "en:cereals-and-their-products",
+      "en:breads",
+      "en:sliced-breads",
+      "en:wholemeal-breads",
+      "en:wholemeal-sliced-breads"
+    ]
+  },
+  {
+    "name": "tartine de campagne",
+    "brand": "La Boulangère",
+    "categories": [
+      "en:plant-based-foods-and-beverages",
+      "en:plant-based-foods",
+      "en:cereals-and-potatoes",
+      "en:cereals-and-their-products",
+      "en:breads",
+      "en:pains-de-campagne",
+      "fr:Pain de mie de campagne"
+    ]
+  },
+  {
+    "name": "Nocciolata",
+    "brand": "Rigoni di Asiago",
+    "categories": [
+      "en:breakfasts",
+      "en:spreads",
+      "en:sweet-spreads",
+      "fr:pates-a-tartiner",
+      "en:chocolate-spreads",
+      "en:hazelnut-spreads",
+      "en:cocoa-and-hazelnuts-spreads"
+    ]
+  },
+  {
+    "name": "Pain de mie american sandwich complet sans sucres ajoutés 600g",
+    "brand": "Harrys",
+    "categories": [
+      "en:plant-based-foods-and-beverages",
+      "en:plant-based-foods",
+      "en:cereals-and-potatoes",
+      "en:cereals-and-their-products",
+      "en:breads",
+      "en:sliced-breads",
+      "en:wholemeal-breads",
+      "en:wholemeal-sliced-breads"
+    ]
+  },
+  {
+    "name": "Excellence 70% cacao noir intense",
+    "brand": "Lindt",
+    "categories": [
+      "en:Chocolat noir en tablette extra dégustation à 70% de cacao minimum",
+      "en:Produits fermentés"
+    ]
+  },
+  {
+    "name": "Geröstete Mandel Ohne Zucker!",
+    "brand": "alpro",
+    "categories": [
+      "en:Mandelmilch"
+    ]
+  },
+  {
+    "name": "Coke Zero",
+    "brand": "Coca-Cola",
+    "categories": [
+      "en:beverages-and-beverages-preparations",
+      "en:beverages",
+      "en:non-alcoholic-beverages",
+      "en:soft-drinks",
+      "en:artificially-sweetened-beverages",
+      "en:carbonated-drinks",
+      "en:flavoured-soft-drinks",
+      "en:diet-beverages",
+      "en:sodas",
+      "en:colas",
+      "en:diet-sodas",
+      "en:diet-cola-soft-drink"
+    ]
+  },
+  {
+    "name": "Fourrés Chocolat Noir",
+    "brand": "Bjorg",
+    "categories": [
+      "en:snacks",
+      "en:sweet-snacks",
+      "en:biscuits-and-cakes",
+      "en:biscuits-and-crackers",
+      "en:biscuits",
+      "en:chocolate-biscuits",
+      "en:filled-biscuits",
+      "en:dark-chocolate-biscuits",
+      "en:sandwich-biscuits"
+    ]
+  },
+  {
+    "name": "KRISPROLLS Complets",
+    "brand": "Krisprolls",
+    "categories": [
+      "en:plant-based-foods-and-beverages",
+      "en:plant-based-foods",
+      "en:cereals-and-potatoes",
+      "en:cereals-and-their-products",
+      "en:breads",
+      "en:rusks",
+      "en:toasts",
+      "en:toasted-bread-rolls",
+      "fr:Petit pain grillé suédois sans sucre",
+      "fr:Petit-pain-suedois-sans-sucre"
+    ]
+  },
+  {
+    "name": "Pesto alla Genovese",
+    "brand": "Barilla",
+    "categories": [
+      "en:condiments",
+      "en:sauces",
+      "en:pasta-sauces",
+      "en:pestos",
+      "en:cooking-sauces",
+      "en:green-pestos"
+    ]
+  },
+  {
+    "name": "CRISTALINE Eau De Source 0.5L",
+    "brand": "Cristaline",
+    "categories": [
+      "en:beverages-and-beverages-preparations",
+      "en:beverages",
+      "en:snacks",
+      "en:waters",
+      "en:spring-waters"
+    ]
+  },
+  {
+    "name": "Avoine chocolat",
+    "brand": "Bjorg",
+    "categories": [
+      "en:plant-based-foods-and-beverages",
+      "en:plant-based-foods",
+      "en:snacks",
+      "en:cereals-and-potatoes",
+      "en:sweet-snacks",
+      "en:cereals-and-their-products",
+      "en:biscuits-and-cakes",
+      "en:biscuits-and-crackers",
+      "en:biscuits",
+      "en:oats-and-their-products",
+      "en:chocolate-biscuits",
+      "en:oatmeal-biscuits"
+    ]
+  },
+  {
+    "name": "Croustillant Chocolat",
+    "brand": "Bjorg",
+    "categories": [
+      "en:plant-based-foods-and-beverages",
+      "en:plant-based-foods",
+      "en:breakfasts",
+      "en:cereals-and-potatoes",
+      "en:cereals-and-their-products",
+      "en:breakfast-cereals",
+      "en:chocolate-cereals",
+      "en:breakfast-cereals-rich-in-fibre",
+      "en:crunchy-cereal-clusters",
+      "en:cereal-clusters-with-chocolate"
+    ]
+  },
+  {
+    "name": "Rigoni di Asiago - Nocciolata bio",
+    "brand": "Rigoni di Asiago",
+    "categories": [
+      "en:breakfasts",
+      "en:spreads",
+      "en:sweet-spreads",
+      "fr:pates-a-tartiner",
+      "en:chocolate-spreads",
+      "en:hazelnut-spreads",
+      "en:cocoa-and-hazelnuts-spreads"
+    ]
+  },
+  {
+    "name": "Walnusskerne",
+    "brand": "Alesto",
+    "categories": [
+      "en:plant-based-foods-and-beverages",
+      "en:plant-based-foods",
+      "en:nuts-and-their-products",
+      "en:nuts",
+      "en:shelled-nuts",
+      "en:walnuts",
+      "en:black-walnuts",
+      "en:walnut-kernels"
+    ]
+  },
+  {
+    "name": "Carré Frais - Nature",
+    "brand": "Elle & Vire",
+    "categories": [
+      "en:dairies",
+      "en:fermented-foods",
+      "en:fermented-milk-products",
+      "en:spreads",
+      "en:cheeses",
+      "en:salted-spreads",
+      "en:pasteurised-products",
+      "en:cheese-spreads",
+      "en:pasteurized-cheeses"
+    ]
+  },
+  {
+    "name": "Paysan Breton - Le Fromage Fouetté Madame Loïk - Nature au Sel de Guérande",
+    "brand": "Paysan Breton, Le Fromage Fouetté Madame Loïk",
+    "categories": [
+      "en:dairies",
+      "en:fermented-foods",
+      "en:fermented-milk-products",
+      "en:spreads",
+      "en:cheeses",
+      "en:salted-spreads",
+      "en:cheese-spreads",
+      "fr:Fromage fouetté"
+    ]
+  },
+  {
+    "name": "Figue & son",
+    "brand": "Gerblé",
+    "categories": [
+      "en:snacks",
+      "en:sweet-snacks",
+      "en:biscuits-and-cakes",
+      "en:biscuits-and-crackers",
+      "en:biscuits",
+      "fr:Biscuits au son de blé",
+      "fr:Biscuits au son de blé et la figue"
+    ]
+  },
+  {
+    "name": "Jben",
+    "brand": "Jaouda",
+    "categories": [
+      "en:dairies",
+      "en:fermented-foods",
+      "en:fermented-milk-products",
+      "en:spreads",
+      "en:cheeses",
+      "en:salted-spreads",
+      "en:cheese-spreads",
+      "en:Fromage frais nature à 21%de matière grasse"
+    ]
+  },
+  {
+    "name": "Flocons d'avoine",
+    "brand": "Bjorg",
+    "categories": [
+      "en:plant-based-foods-and-beverages",
+      "en:plant-based-foods",
+      "en:breakfasts",
+      "en:cereals-and-potatoes",
+      "en:cereals-and-their-products",
+      "en:breakfast-cereals",
+      "en:flakes",
+      "en:cereal-flakes",
+      "en:oats-and-their-products",
+      "en:rolled-flakes",
+      "en:rolled-cereal-flakes",
+      "en:rolled-oats"
+    ]
+  },
+  {
+    "name": "Les tranches Végé - lentilles corail",
+    "brand": "Fleury Michon",
+    "categories": [
+      "en:plant-based-foods-and-beverages",
+      "en:plant-based-foods",
+      "en:dairy-substitutes",
+      "en:vegan-products",
+      "en:meat-alternatives",
+      "en:cheese-substitutes",
+      "en:sliced-cheese-substitutes"
+    ]
+  },
+  {
+    "name": "Pain de mie american sandwich rustique sans sucres ajoutés 500g",
+    "brand": "Harrys",
+    "categories": [
+      "en:plant-based-foods-and-beverages",
+      "en:plant-based-foods",
+      "en:cereals-and-potatoes",
+      "en:cereals-and-their-products",
+      "en:breads",
+      "en:sliced-breads"
+    ]
+  },
+  {
+    "name": "Almonds natural",
+    "brand": "Alesto, Test de mârque",
+    "categories": [
+      "en:beverages-and-beverages-preparations",
+      "en:plant-based-foods-and-beverages",
+      "en:plant-based-foods",
+      "en:cocoa-and-its-products",
+      "en:nuts-and-their-products",
+      "en:beverage-preparations",
+      "en:nuts",
+      "en:almonds",
+      "en:cocoa-and-chocolate-powders",
+      "en:instant-beverages",
+      "en:instant-chocolate-powders",
+      "en:Test de catégorie"
+    ]
+  },
+  {
+    "name": "Be Nuts ! - Pâte à tartiner Cacahuète",
+    "brand": "Andros",
+    "categories": [
+      "en:plant-based-foods-and-beverages",
+      "en:plant-based-foods",
+      "en:legumes-and-their-products",
+      "en:breakfasts",
+      "en:spreads",
+      "en:plant-based-spreads",
+      "en:sweet-spreads",
+      "en:oilseed-purees",
+      "en:legume-butters",
+      "en:peanut-butters",
+      "fr:pates-a-tartiner"
+    ]
+  },
+  {
+    "name": "PESTO ROSSO",
+    "brand": "Barilla",
+    "categories": [
+      "en:condiments",
+      "en:sauces",
+      "en:pestos",
+      "en:red-pestos"
+    ]
+  },
+  {
+    "name": "Pomme Noisette",
+    "brand": "Gerblé",
+    "categories": [
+      "en:snacks",
+      "en:sweet-snacks",
+      "en:biscuits-and-cakes",
+      "en:biscuits-and-crackers",
+      "en:biscuits",
+      "en:dry-biscuits"
+    ]
+  },
+  {
+    "name": "Pâte à tartiner noisettes et cacao",
+    "brand": "Bonne Maman",
+    "categories": [
+      "en:breakfasts",
+      "en:spreads",
+      "en:sweet-spreads",
+      "fr:pates-a-tartiner",
+      "en:chocolate-spreads",
+      "en:hazelnut-spreads",
+      "en:cocoa-and-hazelnuts-spreads"
+    ]
+  },
+  {
+    "name": "Brot",
+    "brand": "Lidl",
+    "categories": [
+      "en:plant-based-foods-and-beverages",
+      "en:plant-based-foods",
+      "en:cereals-and-potatoes",
+      "en:cereals-and-their-products",
+      "en:breads"
+    ]
+  },
+  {
+    "name": "Chips de lentilles saveur fines herbes",
+    "brand": "Vico",
+    "categories": [
+      "en:snacks",
+      "en:salty-snacks",
+      "en:appetizers",
+      "en:biscuits-and-crackers",
+      "en:chips-and-fries",
+      "en:crisps",
+      "en:crackers-appetizers",
+      "en:lentil-crisps",
+      "fr:Chips-produits-aperitifs"
+    ]
+  },
+  {
+    "name": "Coca-Cola Original",
+    "brand": "Coca-Cola",
+    "categories": [
+      "en:Boissons avec sucre ajouté",
+      "en:Boissons gazeuses sucrées sans jus de fruit",
+      "en:Sodas au cola"
+    ]
+  },
+  {
+    "name": "Шоколад 85% какаова маса",
+    "brand": "J.D: Gross",
+    "categories": [
+      "en:snacks",
+      "en:sweet-snacks",
+      "en:cocoa-and-its-products",
+      "en:chocolates",
+      "en:dark-chocolates"
+    ]
+  },
+  {
+    "name": "Protein Cacahuetes🥜 & Chocolat🍫",
+    "brand": "Nature Valley Protein",
+    "categories": [
+      "en:plant-based-foods-and-beverages",
+      "en:plant-based-foods",
+      "en:snacks",
+      "en:sweet-snacks",
+      "en:specific-products",
+      "en:biscuits-and-cakes",
+      "en:biscuits-and-crackers",
+      "en:nuts-and-their-products",
+      "en:products-for-specific-diets",
+      "en:biscuits",
+      "en:dietary-supplements",
+      "en:products-without-gluten",
+      "en:bars",
+      "en:bodybuilding-supplements",
+      "en:nut-bars",
+      "en:protein-bars",
+      "en:gluten-free-biscuits",
+      "en:peanut-bars"
+    ]
+  },
+  {
+    "name": "Čokoláda 74%",
+    "brand": "Lidl",
+    "categories": [
+      "en:snacks",
+      "en:sweet-snacks",
+      "en:cocoa-and-its-products",
+      "en:chocolates",
+      "en:dark-chocolates",
+      "en:extra-fine-dark-chocolates",
+      "en:Cacao-et-derives"
+    ]
+  },
+  {
+    "name": "Tartine Doux",
+    "brand": "Primevère",
+    "categories": [
+      "en:plant-based-foods-and-beverages",
+      "en:plant-based-foods",
+      "en:spreads",
+      "en:fats",
+      "en:plant-based-spreads",
+      "en:salted-spreads",
+      "en:vegetable-fats",
+      "en:spreadable-fats",
+      "en:margarines",
+      "en:light-margarines"
+    ]
+  },
+  {
+    "name": "Tartines craquantes quinoa - pois chiche sans gluten",
+    "brand": "Jardin Bio étic",
+    "categories": [
+      "en:plant-based-foods-and-beverages",
+      "en:plant-based-foods",
+      "en:snacks",
+      "en:cereals-and-potatoes",
+      "en:cereals-and-their-products",
+      "en:extruded-crispbreads"
+    ]
+  },
+  {
+    "name": "Les Tranches Végé Pois chiches",
+    "brand": "Fleury Michon",
+    "categories": [
+      "en:plant-based-foods-and-beverages",
+      "en:plant-based-foods",
+      "en:meat-alternatives",
+      "en:meat-analogues",
+      "en:meat-analogues-from-pea-proteins"
+    ]
+  },
+  {
+    "name": "Margarine bio doux tartine & cuisson",
+    "brand": "Primevère",
+    "categories": [
+      "en:plant-based-foods-and-beverages",
+      "en:plant-based-foods",
+      "en:spreads",
+      "en:fats",
+      "en:plant-based-spreads",
+      "en:salted-spreads",
+      "en:vegetable-fats",
+      "en:spreadable-fats",
+      "en:margarines",
+      "en:light-margarines"
+    ]
+  },
+  {
+    "name": "Original",
+    "brand": "Tuc",
+    "categories": [
+      "en:snacks",
+      "en:salty-snacks",
+      "en:appetizers",
+      "en:biscuits-and-crackers",
+      "en:crackers-appetizers"
+    ]
+  },
+  {
+    "name": "Hafer Milch",
+    "brand": "alpro",
+    "categories": [
+      "en:beverages-and-beverages-preparations",
+      "en:plant-based-foods-and-beverages",
+      "en:beverages",
+      "en:plant-based-foods",
+      "en:cereals-and-potatoes",
+      "en:cereals-and-their-products",
+      "en:dairy-substitutes",
+      "en:plant-based-beverages",
+      "en:milk-substitutes",
+      "en:oats-and-their-products",
+      "en:plant-based-milk-alternatives",
+      "en:cereal-based-drinks",
+      "en:oat-based-drinks",
+      "en:haverdrink",
+      "en:plantaardige-drinks",
+      "en:plantaardige-zuivel-alternatieven",
+      "en:vegan-en-plantaardig",
+      "en:vegetarisch"
+    ]
+  },
+  {
+    "name": "Muesli Raisin, Figue, Abricot",
+    "brand": "Bjorg",
+    "categories": [
+      "en:plant-based-foods-and-beverages",
+      "en:plant-based-foods",
+      "en:breakfasts",
+      "en:cereals-and-potatoes",
+      "en:cereals-and-their-products",
+      "en:breakfast-cereals"
+    ]
+  },
+  {
+    "name": "Biscuit raisins",
+    "brand": "Gerblé",
+    "categories": [
+      "en:snacks",
+      "en:sweet-snacks",
+      "en:biscuits-and-cakes",
+      "en:biscuits-and-crackers",
+      "en:biscuits",
+      "en:shortbread-cookies",
+      "en:fruit-biscuits",
+      "en:shortbread-biscuit-with-fruits"
+    ]
+  },
+  {
+    "name": "Be Nuts ! 100 % Cacahuète",
+    "brand": "Andros",
+    "categories": [
+      "en:plant-based-foods-and-beverages",
+      "en:plant-based-foods",
+      "en:legumes-and-their-products",
+      "en:spreads",
+      "en:plant-based-spreads",
+      "en:nuts-and-their-products",
+      "en:oilseed-purees",
+      "en:legume-butters",
+      "en:nut-butters",
+      "en:peanut-butters"
+    ]
+  },
+  {
+    "name": "Complet & Graines",
+    "brand": "La Boulangère",
+    "categories": [
+      "en:plant-based-foods-and-beverages",
+      "en:plant-based-foods",
+      "en:cereals-and-potatoes",
+      "en:frozen-foods",
+      "en:cereals-and-their-products",
+      "en:breads",
+      "en:frozen-breads",
+      "en:sliced-breads",
+      "en:wholemeal-breads",
+      "en:wholemeal-sliced-breads"
+    ]
+  },
+  {
+    "name": "BjORG AMANDE ALMOND SANS SUCRE- NO SUGAR",
+    "brand": "Bjorg",
+    "categories": [
+      "en:beverages-and-beverages-preparations",
+      "en:plant-based-foods-and-beverages",
+      "en:beverages",
+      "en:plant-based-foods",
+      "en:dairy-substitutes",
+      "en:plant-based-beverages",
+      "en:milk-substitutes",
+      "en:nuts-and-their-products",
+      "en:plant-based-milk-alternatives",
+      "en:nut-based-drinks",
+      "en:almond-based-drinks",
+      "en:unsweetened-plain-almond-based-drinks"
+    ]
+  },
+  {
+    "name": "Avoine - Boisson biologique",
+    "brand": "Bjorg",
+    "categories": [
+      "en:beverages-and-beverages-preparations",
+      "en:plant-based-foods-and-beverages",
+      "en:beverages",
+      "en:plant-based-foods",
+      "en:cereals-and-potatoes",
+      "en:cereals-and-their-products",
+      "en:dairy-substitutes",
+      "en:plant-based-beverages",
+      "en:milk-substitutes",
+      "en:oats-and-their-products",
+      "en:plant-based-milk-alternatives",
+      "en:cereal-based-drinks",
+      "en:unsweetened-beverages",
+      "en:oat-based-drinks",
+      "fr:Boissons-vegetales-a-base-d-avoine"
+    ]
+  },
+  {
+    "name": "UHT jaouda 1L",
+    "brand": "Jaouda",
+    "categories": [
+      "en:dairies",
+      "en:milks-liquid-and-powder",
+      "en:milks",
+      "en:homogenized-milks",
+      "en:pasteurised-products",
+      "en:uht-milks",
+      "en:whole-milks",
+      "en:cow-milks",
+      "en:whole-milk-uht"
+    ]
+  },
+  {
+    "name": "Nussmix",
+    "brand": "Alesto",
+    "categories": [
+      "en:plant-based-foods-and-beverages",
+      "en:plant-based-foods",
+      "en:nuts-and-their-products",
+      "en:nuts",
+      "en:mixed-nuts"
+    ]
+  },
+  {
+    "name": "Biscuit lait chocolat",
+    "brand": "Gerblé",
+    "categories": [
+      "en:snacks",
+      "en:sweet-snacks",
+      "en:biscuits-and-cakes",
+      "en:biscuits-and-crackers",
+      "en:biscuits",
+      "en:chocolate-biscuits"
+    ]
+  },
+  {
+    "name": "8 Pains au lait frais Bio 280g",
+    "brand": "La Boulangère, La Boulangère Bio",
+    "categories": [
+      "en:plant-based-foods-and-beverages",
+      "en:plant-based-foods",
+      "en:snacks",
+      "en:breakfasts",
+      "en:cereals-and-potatoes",
+      "en:sweet-snacks",
+      "en:cereals-and-their-products",
+      "en:sweet-pastries-and-pies",
+      "en:viennoiseries",
+      "en:breads",
+      "en:sweet-buns",
+      "en:milk-bread-rolls"
+    ]
+  },
+  {
+    "name": "Ain Saïss",
+    "brand": "Danone",
+    "categories": [
+      "en:beverages-and-beverages-preparations",
+      "en:beverages",
+      "en:non-alcoholic-beverages",
+      "en:waters",
+      "en:spring-waters",
+      "en:mineral-waters",
+      "en:unsweetened-beverages"
+    ]
+  },
+  {
+    "name": "wasa",
+    "brand": "wasa",
+    "categories": [
+      "en:plant-based-foods-and-beverages",
+      "en:plant-based-foods",
+      "en:snacks",
+      "en:cereals-and-potatoes",
+      "en:cereals-and-their-products",
+      "en:salty-snacks",
+      "en:appetizers",
+      "en:chips-and-fries",
+      "en:breads",
+      "en:crisps",
+      "en:crispbreads",
+      "en:crispbreads-wholemeal",
+      "en:extruded-crispbreads",
+      "en:extruded-and-grilled-crispbread"
+    ]
+  },
+  {
+    "name": "100% mie complet 500g",
+    "brand": "Harrys",
+    "categories": [
+      "en:plant-based-foods-and-beverages",
+      "en:plant-based-foods",
+      "en:cereals-and-potatoes",
+      "en:cereals-and-their-products",
+      "en:breads",
+      "en:sliced-breads",
+      "en:wholemeal-breads",
+      "en:sliced-breads-without-crust",
+      "en:wholemeal-sliced-breads"
+    ]
+  },
+  {
+    "name": "Sardines Huile d'Olive Vierge Extra",
+    "brand": "Parmentier",
+    "categories": [
+      "en:seafood",
+      "en:fishes-and-their-products",
+      "en:canned-foods",
+      "en:fishes",
+      "en:fatty-fishes",
+      "en:canned-fishes",
+      "en:sardines",
+      "en:canned-sardines",
+      "en:sardines-in-oil",
+      "en:sardines-in-olive-oil"
+    ]
+  },
+  {
+    "name": "Salade & Compagnie Manhattan Poulet Roti",
+    "brand": "Sodebo",
+    "categories": [
+      "en:meals",
+      "en:pasta-dishes",
+      "en:prepared-salads",
+      "en:meals-with-meat",
+      "en:salads-with-egg-or-meat-or-fish",
+      "en:meals-with-poultry",
+      "en:meals-with-chicken",
+      "en:pasta-salads",
+      "en:salads-with-meat",
+      "en:pasta-salad-with-meat",
+      "en:pasta-salad-with-chicken"
+    ]
+  },
+  {
+    "name": "Cracotte Céréales Complètes",
+    "brand": "LU",
+    "categories": [
+      "en:plant-based-foods-and-beverages",
+      "en:plant-based-foods",
+      "en:snacks",
+      "en:cereals-and-potatoes",
+      "en:extruded-crispbreads"
+    ]
+  },
+  {
+    "name": "Pain de mie grandes tranches Toastiligne complet",
+    "brand": "La Boulangère",
+    "categories": [
+      "en:plant-based-foods-and-beverages",
+      "en:plant-based-foods",
+      "en:cereals-and-potatoes",
+      "en:cereals-and-their-products",
+      "en:breads",
+      "en:sliced-breads",
+      "en:wholemeal-breads",
+      "en:packaged-breads",
+      "en:wholemeal-sliced-breads"
+    ]
+  },
+  {
+    "name": "Nutella Plant-Based",
+    "brand": "Ferrero, Nutella",
+    "categories": [
+      "en:breakfasts",
+      "en:spreads",
+      "en:sweet-spreads",
+      "fr:pates-a-tartiner",
+      "en:chocolate-spreads",
+      "en:hazelnut-spreads",
+      "en:cocoa-and-hazelnuts-spreads"
+    ]
+  },
+  {
+    "name": "Beurre bio cacahuète",
+    "brand": "Ethiquable",
+    "categories": [
+      "en:plant-based-foods-and-beverages",
+      "en:plant-based-foods",
+      "en:legumes-and-their-products",
+      "en:spreads",
+      "en:plant-based-spreads",
+      "en:oilseed-purees",
+      "en:legume-butters",
+      "en:peanut-butters"
+    ]
+  },
+  {
+    "name": "Cocacola original 500",
+    "brand": "Coca-Cola",
+    "categories": [
+      "en:beverages-and-beverages-preparations",
+      "en:beverages",
+      "en:non-alcoholic-beverages",
+      "en:soft-drinks",
+      "en:carbonated-drinks",
+      "en:flavoured-soft-drinks",
+      "en:sodas",
+      "en:colas",
+      "en:caffeinated-colas",
+      "en:sweetened-beverages"
+    ]
+  },
+  {
+    "name": "pain de mie grandes tranches spécial sandwich complet",
+    "brand": "Maître Jean Pierre",
+    "categories": [
+      "en:plant-based-foods-and-beverages",
+      "en:plant-based-foods",
+      "en:cereals-and-potatoes",
+      "en:cereals-and-their-products",
+      "en:breads",
+      "en:sliced-breads",
+      "en:wholemeal-breads",
+      "en:wholemeal-sliced-breads"
+    ]
+  },
+  {
+    "name": "Cookie cacao pépites Sans Sucre",
+    "brand": "Gerblé",
+    "categories": [
+      "en:snacks",
+      "en:sweet-snacks",
+      "en:biscuits-and-cakes",
+      "en:biscuits-and-crackers",
+      "en:biscuits",
+      "en:chocolate-biscuits"
+    ]
+  },
+  {
+    "name": "Amande",
+    "brand": "Gerblé",
+    "categories": [
+      "en:snacks",
+      "en:sweet-snacks",
+      "en:biscuits-and-cakes",
+      "en:biscuits-and-crackers",
+      "en:biscuits"
+    ]
+  },
+  {
+    "name": "Blé Complet Wraps",
+    "brand": "Old El Paso",
+    "categories": [
+      "en:plant-based-foods-and-beverages",
+      "en:plant-based-foods",
+      "en:cereals-and-potatoes",
+      "en:cereals-and-their-products",
+      "en:breads",
+      "en:flatbreads",
+      "en:wheat-breads",
+      "en:wheat-flatbreads",
+      "en:white-breads"
+    ]
+  },
+  {
+    "name": "La gâche tranchée",
+    "brand": "La Fournée Dorée",
+    "categories": [
+      "en:snacks",
+      "en:sweet-snacks",
+      "en:sweet-pastries-and-pies",
+      "en:viennoiseries",
+      "en:brioches"
+    ]
+  },
+  {
+    "name": "Pains au lait",
+    "brand": "Pasquier",
+    "categories": [
+      "en:snacks",
+      "en:sweet-snacks",
+      "en:sweet-pastries-and-pies",
+      "en:viennoiseries",
+      "en:sweet-buns",
+      "en:milk-bread-rolls"
+    ]
+  },
+  {
+    "name": "Harrys brioche tressee nature au sucre perle sans additifs 500g",
+    "brand": "Harrys",
+    "categories": [
+      "en:plant-based-foods-and-beverages",
+      "en:plant-based-foods",
+      "en:snacks",
+      "en:cereals-and-potatoes",
+      "en:sweet-snacks",
+      "en:cereals-and-their-products",
+      "en:sweet-pastries-and-pies",
+      "en:viennoiseries",
+      "en:breads",
+      "en:brioches",
+      "en:pure-butter-brioche",
+      "fr:brioches-tressees",
+      "en:packaged-breads",
+      "fr:Brioches natures"
+    ]
+  },
+  {
+    "name": "اكوافينا",
+    "brand": "AQUAFINA",
+    "categories": [
+      "en:beverages-and-beverages-preparations",
+      "en:beverages",
+      "en:waters",
+      "en:spring-waters",
+      "en:mineral-waters",
+      "en:table-waters"
+    ]
+  },
+  {
+    "name": "Weetabix",
+    "brand": "Weetabix",
+    "categories": [
+      "en:plant-based-foods-and-beverages",
+      "en:plant-based-foods",
+      "en:breakfasts",
+      "en:cereals-and-potatoes",
+      "en:cereals-and-their-products",
+      "en:breakfast-cereals",
+      "en:breakfast-cereals-rich-in-fibre",
+      "fr:Weetabix"
+    ]
+  },
+  {
+    "name": "Jambon à l'étouffée sans nitrite",
+    "brand": "Herta",
+    "categories": [
+      "en:meats-and-their-products",
+      "en:pork-and-its-products",
+      "en:prepared-meats",
+      "en:cooked-charcuterie",
+      "en:prepared-pork-meats",
+      "en:cooked-pork-charcuterie",
+      "en:hams",
+      "en:white-hams"
+    ]
+  },
+  {
+    "name": "Biscuits Soja Figue",
+    "brand": "Gerblé",
+    "categories": [
+      "en:snacks",
+      "en:sweet-snacks",
+      "en:biscuits-and-cakes",
+      "en:biscuits-and-crackers",
+      "en:biscuits"
+    ]
+  },
+  {
+    "name": "Lait",
+    "brand": "Jaouda",
+    "categories": [
+      "en:dairies",
+      "en:meals",
+      "en:milks-liquid-and-powder",
+      "en:milks",
+      "en:semi-skimmed-milks"
+    ]
+  },
+  {
+    "name": "Tartines céréales 450g",
+    "brand": "La Boulangère",
+    "categories": [
+      "en:plant-based-foods-and-beverages",
+      "en:plant-based-foods",
+      "en:snacks",
+      "en:cereals-and-potatoes",
+      "en:sweet-snacks",
+      "en:cereals-and-their-products",
+      "en:sweet-pastries-and-pies",
+      "en:viennoiseries",
+      "en:breads",
+      "en:sliced-breads",
+      "en:multigrain-breads",
+      "en:multigrain-sliced-breads"
+    ]
+  },
+  {
+    "name": "Muesli avoine chocolat bio",
+    "brand": "Bjorg",
+    "categories": [
+      "en:plant-based-foods-and-beverages",
+      "en:plant-based-foods",
+      "en:breakfasts",
+      "en:cereals-and-potatoes",
+      "en:cereals-and-their-products",
+      "en:breakfast-cereals",
+      "en:chocolate-cereals",
+      "en:mueslis",
+      "en:mueslis-with-chocolate"
+    ]
+  },
+  {
+    "name": "St Môret",
+    "brand": "St Môret",
+    "categories": [
+      "en:dairies",
+      "en:fermented-foods",
+      "en:fermented-milk-products",
+      "en:spreads",
+      "en:cheeses",
+      "en:salted-spreads",
+      "en:cheese-spreads"
+    ]
+  },
+  {
+    "name": "Cruesli Chocolat noir",
+    "brand": "Quaker",
+    "categories": [
+      "en:plant-based-foods-and-beverages",
+      "en:plant-based-foods",
+      "en:breakfasts",
+      "en:cereals-and-potatoes",
+      "en:cereals-and-their-products",
+      "en:breakfast-cereals",
+      "en:chocolate-cereals",
+      "en:breakfast-cereals-rich-in-fibre",
+      "en:crunchy-cereal-clusters",
+      "en:cereal-clusters-with-chocolate"
+    ]
+  },
+  {
+    "name": "Brioche moins de sucre",
+    "brand": "Harrys",
+    "categories": [
+      "en:plant-based-foods-and-beverages",
+      "en:plant-based-foods",
+      "en:snacks",
+      "en:cereals-and-potatoes",
+      "en:sweet-snacks",
+      "en:cereals-and-their-products",
+      "en:sweet-pastries-and-pies",
+      "en:viennoiseries",
+      "en:breads",
+      "en:brioches",
+      "fr:brioches-tranchees",
+      "en:brioche-prepacked",
+      "fr:Brioches-natures"
+    ]
+  },
+  {
+    "name": "Pain de mie Bio grandes tranches complet sans sucres ajoutés 500g",
+    "brand": "La Boulangère",
+    "categories": [
+      "en:plant-based-foods-and-beverages",
+      "en:plant-based-foods",
+      "en:cereals-and-potatoes",
+      "en:cereals-and-their-products",
+      "en:breads",
+      "en:sliced-breads",
+      "en:wholemeal-breads",
+      "en:wholemeal-sliced-breads"
+    ]
+  },
+  {
+    "name": "Blanc de Poulet - 25% de Sel*",
+    "brand": "Fleury Michon",
+    "categories": [
+      "en:meats-and-their-products",
+      "en:prepared-meats",
+      "en:cooked-charcuterie",
+      "en:chicken-and-its-products",
+      "en:prepared-poultry-meats",
+      "en:poultry-hams",
+      "en:prepared-chicken-meats",
+      "en:cooked-chicken-breast-slices"
+    ]
+  },
+  {
+    "name": "Beau & bon Céréales & graines",
+    "brand": "Harrys",
+    "categories": [
+      "en:plant-based-foods-and-beverages",
+      "en:plant-based-foods",
+      "en:cereals-and-potatoes",
+      "en:cereals-and-their-products",
+      "en:breads",
+      "en:sliced-breads",
+      "en:multigrain-breads",
+      "en:wheat-breads",
+      "en:white-breads",
+      "en:multigrain-sliced-breads"
+    ]
+  },
+  {
+    "name": "Biscuits croquants au coeur onctueux de Nutella®",
+    "brand": "Nutella",
+    "categories": [
+      "en:snacks",
+      "en:sweet-snacks",
+      "en:biscuits-and-cakes",
+      "en:biscuits-and-crackers",
+      "en:biscuits",
+      "en:biscuits-cookies-shelf-stable",
+      "fr:Biscoitos recheados"
+    ]
+  },
+  {
+    "name": "Beurre de cacahuètes",
+    "brand": "Maribel",
+    "categories": [
+      "en:plant-based-foods-and-beverages",
+      "en:plant-based-foods",
+      "en:legumes-and-their-products",
+      "en:spreads",
+      "en:plant-based-spreads",
+      "en:nuts-and-their-products",
+      "en:oilseed-purees",
+      "en:legume-butters",
+      "en:nut-butters",
+      "en:peanut-butters"
+    ]
+  },
+  {
+    "name": "le blanc nature 900g araai",
+    "brand": "le berger",
+    "categories": [
+      "en:dairies",
+      "en:fermented-foods",
+      "en:desserts",
+      "en:fermented-milk-products",
+      "en:cheeses",
+      "en:dairy-desserts",
+      "en:fermented-dairy-desserts",
+      "en:fromages-blancs-petit-suisses-and-skyr",
+      "fr:fromages-blancs"
+    ]
+  }
+]

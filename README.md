@@ -83,3 +83,24 @@ development MariaDB data:
 ```sh
 dc exec --user www-data app vendor/bin/phpunit --no-coverage
 ```
+
+## Optional demo data
+
+The demo seeder only runs when the business-data tables are empty. It creates
+fictional clients, providers, prices, stock, receipts, sales, payments, and
+transfers associated with the first existing user. Products are shared across
+accounts in this application. To load the sample data:
+
+```sh
+dc exec --user www-data app php artisan db:seed --class=DemoDataSeeder
+```
+
+Product names and category tags in the sample are attributed to
+[Open Food Facts](https://world.openfoodfacts.org/), retrieved from its staging
+API on 2026-12-08. The database is published under the
+[Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1.0/);
+individual contents are under the
+[Database Contents License](https://opendatacommons.org/licenses/dbcl/1.0/).
+Open Food Facts data is user-contributed and is not guaranteed to be accurate.
+Demo prices, stock quantities, clients, providers, and financial records are
+fictional.
