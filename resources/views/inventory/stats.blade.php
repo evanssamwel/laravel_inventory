@@ -8,7 +8,8 @@
                     <h4 class="card-title">Statistics by Quantity (TOP 15)</h4>
                 </div>
                 <div class="card-body">
-                    <table class="table">
+                    <div class="table-responsive">
+                        <table class="table">
                         <thead>
                             <th>ID</th>
                             <th>Category</th>
@@ -37,7 +38,7 @@
                                 </tr>
                             @endforeach
                         </tbody>
-                    </table>
+                        </table>
                 </div>
             </div>
         </div>

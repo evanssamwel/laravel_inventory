@@ -17,7 +17,7 @@
                 </div>
                 <div class="card-body">
                     
-                    <div class="">
+                    <div class="table-responsive">
                         <table class="table tablesorter " id="">
                             <thead class=" text-primary">
                                 <th scope="col">Method</th>

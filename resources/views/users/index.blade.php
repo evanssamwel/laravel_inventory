@@ -17,7 +17,7 @@
                 <div class="card-body">
                     @include('alerts.success')
 
-                    <div class="">
+                    <div class="table-responsive">
                         <table class="table tablesorter " id="">
                             <thead class=" text-primary">
                                 <th scope="col">{{ __('Name') }}</th>

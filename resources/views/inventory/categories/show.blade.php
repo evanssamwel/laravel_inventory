@@ -8,7 +8,8 @@
                     <h4 class="card-title">Category Information</h4>
                 </div>
                 <div class="card-body">
-                    <table class="table">
+                    <div class="table-responsive">
+                        <table class="table">
                         <thead>
                             <th>ID</th>
                             <th>Name</th>
@@ -27,7 +28,7 @@
                                 <td>${{ round($category->products->avg('price'), 2) }}</td>
                             </tr>
                         </tbody>
-                    </table>
+                        </table>
                 </div>
             </div>
         </div>
@@ -39,7 +40,8 @@
                     <h4 class="card-title">products: {{ $products->count() }}</h4>
                 </div>
                 <div class="card-body">
-                    <table class="table">
+                    <div class="table-responsive">
+                        <table class="table">
                         <thead>
                             <th>ID</th>
                             <th>Name</th>
@@ -70,7 +72,7 @@
                                 </tr>
                             @endforeach
                         </tbody>
-                    </table>
+                        </table>
                 </div>
                 <div class="card-footer py-4">
                     <nav class="d-flex justify-content-end">

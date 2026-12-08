@@ -9,7 +9,8 @@
                     <h4 class="card-title">Client Information</h4>
                 </div>
                 <div class="card-body">
-                    <table class="table">
+                    <div class="table-responsive">
+                        <table class="table">
                         <thead>
                             <th>ID</th>
                             <th>Name</th>
@@ -42,7 +43,7 @@
                                 <td>{{ (empty($client->sales)) ? date('d-m-y', strtotime($client->sales->reverse()->first()->created_at)) : 'N/A' }}</td>
                             </tr>
                         </tbody>
-                    </table>
+                        </table>
                 </div>
             </div>
         </div>
@@ -62,7 +63,8 @@
                     </div>
                 </div>
                 <div class="card-body">
-                    <table class="table">
+                    <div class="table-responsive">
+                        <table class="table">
                         <thead>
                             <th>ID</th>
                             <th>Date</th>
@@ -79,7 +81,7 @@
                                 </tr>
                             @endforeach
                         </tbody>
-                    </table>
+                        </table>
                 </div>
             </div>
         </div>
@@ -102,7 +104,8 @@
                     </div>
                 </div>
                 <div class="card-body">
-                    <table class="table">
+                    <div class="table-responsive">
+                        <table class="table">
                         <thead>
                             <th>ID</th>
                             <th>Date</th>
@@ -129,7 +132,7 @@
                                 </tr>
                             @endforeach
                         </tbody>
-                    </table>
+                        </table>
                 </div>
             </div>
         </div>

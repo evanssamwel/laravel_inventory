@@ -18,7 +18,8 @@
                     </div>
                 </div>
                 <div class="card-body">
-                    <table class="table">
+                    <div class="table-responsive">
+                        <table class="table">
                         <thead class=" text-primary">
                             <th>Date</th>
                             <th>Title</th>
@@ -51,7 +52,7 @@
                                 </tr>
                             @endforeach
                         </tbody>
-                    </table>
+                        </table>
                 </div>
                 <div class="card-footer py-4">
                     <nav class="d-flex justify-content-end" aria-label="...">

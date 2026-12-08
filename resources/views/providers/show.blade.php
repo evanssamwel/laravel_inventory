@@ -8,7 +8,8 @@
                     <h4 class="card-title">Provider Information</h4>
                 </div>
                 <div class="card-body">
-                    <table class="table">
+                    <div class="table-responsive">
+                        <table class="table">
                         <thead>
                             <th>ID</th>
                             <th>Name</th>
@@ -31,7 +32,7 @@
                                 <td>{{ format_money(abs($provider->transactions->sum('amount'))) }}</td>
                             </tr>
                         </tbody>
-                    </table>
+                        </table>
                 </div>
             </div>
         </div>
@@ -43,7 +44,8 @@
                     <h4 class="card-title">Latest Payments</h4>
                 </div>
                 <div class="card-body">
-                    <table class="table">
+                    <div class="table-responsive">
+                        <table class="table">
                         <thead>
                             <th>Date</th>
                             <th>ID</th>
@@ -64,7 +66,7 @@
                                 </tr>
                             @endforeach
                         </tbody>
-                    </table>
+                        </table>
                 </div>
             </div>
         </div>
@@ -76,7 +78,8 @@
                     <h4 class="card-title">Latest Receipts</h4>
                 </div>
                 <div class="card-body">
-                    <table class="table">
+                    <div class="table-responsive">
+                        <table class="table">
                         <thead>
                             <th>Date</th>
                             <th>ID</th>
@@ -105,7 +108,7 @@
                                 </tr>
                             @endforeach
                         </tbody>
-                    </table>
+                        </table>
                 </div>
             </div>
         </div>

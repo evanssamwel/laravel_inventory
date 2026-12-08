@@ -8,7 +8,8 @@
                     <h4 class="card-title">Method information</h4>
                 </div>
                 <div class="card-body">
-                    <table class="table">
+                    <div class="table-responsive">
+                        <table class="table">
                         <thead>
                             <th>ID</th>
                             <th>Name</th>
@@ -33,7 +34,7 @@
                                 <td>{{ format_money($balances['annual']) }}</td>
                             </tr>
                         </tbody>
-                    </table>
+                        </table>
                 </div>
             </div>
         </div>
@@ -45,7 +46,8 @@
                     <h4 class="card-title">Transactions: {{ $transactions->count() }}</h4>
                 </div>
                 <div class="card-body">
-                    <table class="table">
+                    <div class="table-responsive">
+                        <table class="table">
                         <thead>
                             <th>ID</th>
                             <th>Date</th>
@@ -86,7 +88,7 @@
                                 </tr>
                             @endforeach
                         </tbody>
-                    </table>
+                        </table>
                 </div>
             </div>
         </div>
