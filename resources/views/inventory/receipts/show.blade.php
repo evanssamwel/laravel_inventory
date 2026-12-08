@@ -141,5 +141,5 @@
 @endsection
 
 @push('js')
-    <script src="{{ asset('assets') }}/js/sweetalerts2.js"></script>
+    <script src="{{ asset('assets') }}/js/sweetalert2.js"></script>
 @endpush

@@ -34,6 +34,23 @@ body.register-page {
     max-width: 100%;
 }
 
+@media (max-width: 767.98px) {
+    .content .row {
+        max-width: calc(100% + 30px);
+    }
+
+    .content .row .row {
+        max-width: 100%;
+        margin-right: 0;
+        margin-left: 0;
+    }
+
+    .content .row > [class*="col-md-"] {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+}
+
 @media (max-width: 575.98px) {
     .card-header .row > .col-8,
     .card-header .row > .col-4 {
